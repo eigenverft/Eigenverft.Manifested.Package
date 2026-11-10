@@ -92,10 +92,27 @@ exit 0
 
         $bootstrapScriptPath = Join-Path $script:ModuleProjectRoot 'Bootstrap\Eigenverft.Manifested.Package.Bootstrap.ps1'
         $bootstrapCommandPath = Join-Path $script:ModuleProjectRoot 'Bootstrap\Eigenverft.Manifested.Package.Bootstrap.cmd'
-        (Get-FileHash -LiteralPath $bootstrapScriptPath -Algorithm SHA256).Hash.ToLowerInvariant() |
-            Should -Be ([string]$releaseArtifact.artifactFiles.bootstrapPowerShell.contentHash.value)
-        (Get-FileHash -LiteralPath $bootstrapCommandPath -Algorithm SHA256).Hash.ToLowerInvariant() |
-            Should -Be ([string]$releaseArtifact.artifactFiles.bootstrapCommand.contentHash.value)
+        # Gallery packages can use CRLF while Git checkouts use LF for the same bootstrap text.
+        foreach ($bootstrapFile in @(
+            @{ Id = 'bootstrapPowerShell'; Path = $bootstrapScriptPath },
+            @{ Id = 'bootstrapCommand'; Path = $bootstrapCommandPath }
+        )) {
+            $text = (Get-Content -LiteralPath $bootstrapFile.Path -Raw).Replace("`r`n", "`n")
+            $sha256 = [System.Security.Cryptography.SHA256]::Create()
+            try {
+                $hashes = foreach ($content in @($text, $text.Replace("`n", "`r`n"))) {
+                    [BitConverter]::ToString($sha256.ComputeHash([Text.Encoding]::UTF8.GetBytes($content))).Replace('-', '').ToLowerInvariant()
+                }
+                $hashes | Should -Contain ([string]$releaseArtifact.artifactFiles.($bootstrapFile.Id).contentHash.value)
+            }
+            finally {
+                $sha256.Dispose()
+            }
+            $candidate = $releaseArtifact.artifactFiles.($bootstrapFile.Id).acquisitionCandidates[1]
+            $candidate.kind | Should -Be 'archiveEntry'
+            $candidate.sourceArtifactFileId | Should -Be 'package'
+            $candidate.entryPath | Should -Be ('Bootstrap/' + [System.IO.Path]::GetFileName($bootstrapFile.Path))
+        }
 
         $bootstrapContent = Get-Content -LiteralPath $bootstrapScriptPath -Raw
         $bootstrapContent | Should -Match 'function Get-BootstrapNupkgMetadata'

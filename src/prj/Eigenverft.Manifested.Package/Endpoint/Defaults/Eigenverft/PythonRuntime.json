@@ -5,8 +5,8 @@
     "publisherId": "Eigenverft",
     "publisherName": "Eigenverft",
     "definitionId": "PythonRuntime",
-    "definitionRevision": 11,
-    "publishedAtUtc": "2026-10-10T05:54:44Z",
+    "definitionRevision": 12,
+    "publishedAtUtc": "2026-11-10T06:30:37Z",
     "depotNamespace": "evf",
     "definitionSignature": {
       "kind": "signed",
@@ -16,8 +16,8 @@
       "signerDisplayName": "Eigenverft Package Catalog Signing",
       "certificateSubject": "CN=Eigenverft Package Catalog Signing, O=Eigenverft, OU=Package Catalog",
       "certificatePem": "-----BEGIN CERTIFICATE-----\r\nMIIEeTCCAuGgAwIBAgIIKol+V7w5VAwwDQYJKoZIhvcNAQELBQAwXDEYMBYGA1UE\r\nCxMPUGFja2FnZSBDYXRhbG9nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQD\r\nEyJFaWdlbnZlcmZ0IFBhY2thZ2UgQ2F0YWxvZyBTaWduaW5nMB4XDTI2MDUyNjE3\r\nMDYyMFoXDTM2MDUyNzE3MDYyMFowXDEYMBYGA1UECxMPUGFja2FnZSBDYXRhbG9n\r\nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQDEyJFaWdlbnZlcmZ0IFBhY2th\r\nZ2UgQ2F0YWxvZyBTaWduaW5nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKC\r\nAYEAy74Y0qaGfXBpOhivaSkusxGbSTYxSM3XS63ZndgsJe1GFfbuxfoOgq4Qe9Ll\r\nDw/2lvtToiNeZy08mnVp+NJE9qJUGESZDNoHkR2BniaPW5AlEtTnsclDlbkpuJyG\r\nW4AIUD7Q4ZO+HDy8N/UTmhG0j1p69Q5eXvonkDt62Md7J24C8UXr4nSk13jFo7+Z\r\nBVln3lGes2CK+OYGF/XT3oYEXZRBTW34cobaYbNPGmLm9L+D0UArm0bMrbpRkatP\r\nH1FT6zt4DVQpb1yb3TJKKwuJEdGFPwrRb1SvV7Ni+SJZcGZyHL9KxXlJ5Vg6sfVh\r\nGUu32qmNs8YHfaelPDgWSV4pDX7nyOp1xUud3nBhCHoFcovc21UCTjVUdUfJEBKU\r\ngZkJ76CobCBrNCXImkUe7h2uSxH4MVoyiciEdjuek1l2dI2MxeaqtljKi3dg8QgM\r\nWCOo3I4wQEku4QXAKGZBR3Od40jeBxdOJIIa4OuXcc/MXJZjKOi4OXyncZwf93Vb\r\niNkBAgMBAAGjPzA9MAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud\r\nDgQWBBQQy2kfDvCtojoANV2gIE6JLPhm4TANBgkqhkiG9w0BAQsFAAOCAYEAAU35\r\nPuA16j1nKX4ADmZEi77ho+73XhXXT6YRzo+8iVfx5B/VzJCaEsWzjg1qoPWV+QhY\r\nh3Jrd38pZNBiaTeSCu6f0H7jbjBfHlhOD5878OpJSXe35BG54SQyyAIsw6nAr+AT\r\n9YaQppDrAq/psrPaFVl+70s6uMnop+EDd717eifkSORZO303PraoIn1ZHNcAN5iN\r\n+cSCSp3HBpFjau+X0565543Z6O7OgSeHa6rFyxxGfgphZDMdDbKxx46lZGBeUx/B\r\npgSyxnp3Xgtfp0hpvwAM5rx+um2bDm1XsfCLiXjlN/zdgXneMWaK35KqXSs0EfBy\r\nlhDBIcRCjoA1AbKb0FzoE+oNapzf9NwJGXiuzz6WK0YW4ZP0p2o3xdJDuLNm9dtg\r\n9+53GuSu0GX6e2yl+0H0RafglvJgW7iGVl1ILyy2J9vVCrkL/T0UBrIuQNwJqE0H\r\nX6JfdAlppMDBhmJzm9yHWFwob8IygH59Xqmm0dVqzPhlck1Sm4KmZZ18aWMw\r\n-----END CERTIFICATE-----",
-      "signedAtUtc": "2026-10-10T05:54:50.5727207Z",
-      "signatureValue": "X/qUHJTZFdy+vygxEZ/kFQOiHNw/NWCTeU5hL1UxvJAZEZdOmnNiImxQcyHLJ1Amp9jjOr8uJQrF965Eq0BwGMb6GlxPdtWZzQpTrcpltYOgOrw9xo/jbLzauxoOQ2PM9EiLoIQkcjW1bSRWsNhGbiCKraybieyAHkI4/mVYEEZlsWHeLvtAlYDxGDkm+/AB3wNgS+fiRFDMoYtlgtcZEZg0BHrM6xFXRKH9RFN8HhyKgX7n8PmhzSyv/CrjKzZM7Eh+RVg3PsqbabHXdmrwJFEXlNY0S8+oCVnnmA+nzHWXmM6wn0VsTHZvpY8xt6eWTa11koyxCYwvQ6KDIZQUcmcWMwe2/YeN6slUWIlYmqwK0bss1W3YNQ+96ets2QhgGJKEQe+mane99PgVOcT2Q27ZpGXj04n5dvG0ysNRlhwLeu8Emaw1jIci+i+rh7gwPcjLr+cLFG4oxtyns08bF1owzSA9lA+lBnsacW9Hky9UNn8L6NxBWuUsZFuDjjcW"
+      "signedAtUtc": "2026-11-10T06:34:19.5043162Z",
+      "signatureValue": "YwZLLBTXb/mvU9eSttkvSi7F0oZUAWudfyQWfYq5pRQUryhAXqZvwiWznp8SZejB+Vz9A7I1CYOTUQQAgy/uKziu2WGKnKhtLubdoFUnTJGsZYsw0tnisa+K9n1KiNM/M8CIA+iD5TQV60ypBdL4ublsD4M79tpnRPFpLAZ2/S19XiNxQwyx4zhRFTMMLFJOXguTPgwd/zaW7oG0ym0z6ig+VICEHRie8nubg7aQ5QacY8ZDm1C1WXfts7OMadcossgE2S636JPqmbZpJqLkuVSPVgdQteIZmZNA8qL24QK1IDxWbL0b/FEN4M4KY7BnfpwKXSLStMwIyAJPWzLeQhyx0JAYaAat9i4s4v3tZ9It9Y59UnulhIWm7eqfHXG8McTz/teii3VUHpmZqCHg1iHG/EcARwLPecZBn/4oZ9GRFkLcsSkkLm9jJ1kVhKX9yZ6OTIikEkEgUwxooZnPb4iUdZ5FTtj4GTO5H3ERvl3C3rxZ9cIKRX7e5ieTapq8"
     }
   },
   "display": {
@@ -121,6 +121,108 @@
       }
     ],
     "releases": [
+      {
+        "version": "3.15.2",
+        "releaseTracks": [
+          "stable"
+        ],
+        "upstreamRelease": {
+          "sourceId": "pythonNuGetPackage",
+          "releaseTag": "3.15.2"
+        },
+        "targetArtifacts": {
+          "PythonRuntime-win-x64-stable": {
+            "artifactId": "python-runtime-win-x64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "294f5ed7ab97148fcbb57b8c06ba428f6d282c2bbaa266dbe3137284497998f0"
+                }
+              }
+            }
+          },
+          "PythonRuntime-win-arm64-stable": {
+            "artifactId": "python-runtime-win-arm64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "aeb58f2bb6ba9a4cefacae6c23f720133f82bbdc91c8c9dc9a467d483a1a3534"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "version": "3.14.10",
+        "releaseTracks": [
+          "stable"
+        ],
+        "upstreamRelease": {
+          "sourceId": "pythonNuGetPackage",
+          "releaseTag": "3.14.10"
+        },
+        "targetArtifacts": {
+          "PythonRuntime-win-x64-stable": {
+            "artifactId": "python-runtime-win-x64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "f54ba67c9951c3d773ea47d2bb095150c037c399f0423a968bcda22809241784"
+                }
+              }
+            }
+          },
+          "PythonRuntime-win-arm64-stable": {
+            "artifactId": "python-runtime-win-arm64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "79cac95bc8219587eaf4b073a92162388f567a2509cd2bc497102feaf7dc8a38"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "version": "3.13.17",
+        "releaseTracks": [
+          "stable"
+        ],
+        "upstreamRelease": {
+          "sourceId": "pythonNuGetPackage",
+          "releaseTag": "3.13.17"
+        },
+        "targetArtifacts": {
+          "PythonRuntime-win-x64-stable": {
+            "artifactId": "python-runtime-win-x64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "dce409744b088f94c6e37ba41f8100c384c27e029e843237364c602d30d475e5"
+                }
+              }
+            }
+          },
+          "PythonRuntime-win-arm64-stable": {
+            "artifactId": "python-runtime-win-arm64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "aaa8c60c0adffde214ebd13e19bd79289aedb6452b4883eb08a59592c008456b"
+                }
+              }
+            }
+          }
+        }
+      },
       {
         "version": "3.15.0",
         "releaseTracks": [

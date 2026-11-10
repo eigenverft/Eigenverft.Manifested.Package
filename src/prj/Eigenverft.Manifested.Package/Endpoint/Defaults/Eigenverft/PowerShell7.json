@@ -5,8 +5,8 @@
     "publisherId": "Eigenverft",
     "publisherName": "Eigenverft",
     "definitionId": "PowerShell7",
-    "definitionRevision": 11,
-    "publishedAtUtc": "2026-09-12T11:30:12.9015120Z",
+    "definitionRevision": 12,
+    "publishedAtUtc": "2026-11-10T06:30:37Z",
     "depotNamespace": "evf",
     "definitionSignature": {
       "kind": "signed",
@@ -16,8 +16,8 @@
       "signerDisplayName": "Eigenverft Package Catalog Signing",
       "certificateSubject": "CN=Eigenverft Package Catalog Signing, O=Eigenverft, OU=Package Catalog",
       "certificatePem": "-----BEGIN CERTIFICATE-----\r\nMIIEeTCCAuGgAwIBAgIIKol+V7w5VAwwDQYJKoZIhvcNAQELBQAwXDEYMBYGA1UE\r\nCxMPUGFja2FnZSBDYXRhbG9nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQD\r\nEyJFaWdlbnZlcmZ0IFBhY2thZ2UgQ2F0YWxvZyBTaWduaW5nMB4XDTI2MDUyNjE3\r\nMDYyMFoXDTM2MDUyNzE3MDYyMFowXDEYMBYGA1UECxMPUGFja2FnZSBDYXRhbG9n\r\nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQDEyJFaWdlbnZlcmZ0IFBhY2th\r\nZ2UgQ2F0YWxvZyBTaWduaW5nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKC\r\nAYEAy74Y0qaGfXBpOhivaSkusxGbSTYxSM3XS63ZndgsJe1GFfbuxfoOgq4Qe9Ll\r\nDw/2lvtToiNeZy08mnVp+NJE9qJUGESZDNoHkR2BniaPW5AlEtTnsclDlbkpuJyG\r\nW4AIUD7Q4ZO+HDy8N/UTmhG0j1p69Q5eXvonkDt62Md7J24C8UXr4nSk13jFo7+Z\r\nBVln3lGes2CK+OYGF/XT3oYEXZRBTW34cobaYbNPGmLm9L+D0UArm0bMrbpRkatP\r\nH1FT6zt4DVQpb1yb3TJKKwuJEdGFPwrRb1SvV7Ni+SJZcGZyHL9KxXlJ5Vg6sfVh\r\nGUu32qmNs8YHfaelPDgWSV4pDX7nyOp1xUud3nBhCHoFcovc21UCTjVUdUfJEBKU\r\ngZkJ76CobCBrNCXImkUe7h2uSxH4MVoyiciEdjuek1l2dI2MxeaqtljKi3dg8QgM\r\nWCOo3I4wQEku4QXAKGZBR3Od40jeBxdOJIIa4OuXcc/MXJZjKOi4OXyncZwf93Vb\r\niNkBAgMBAAGjPzA9MAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud\r\nDgQWBBQQy2kfDvCtojoANV2gIE6JLPhm4TANBgkqhkiG9w0BAQsFAAOCAYEAAU35\r\nPuA16j1nKX4ADmZEi77ho+73XhXXT6YRzo+8iVfx5B/VzJCaEsWzjg1qoPWV+QhY\r\nh3Jrd38pZNBiaTeSCu6f0H7jbjBfHlhOD5878OpJSXe35BG54SQyyAIsw6nAr+AT\r\n9YaQppDrAq/psrPaFVl+70s6uMnop+EDd717eifkSORZO303PraoIn1ZHNcAN5iN\r\n+cSCSp3HBpFjau+X0565543Z6O7OgSeHa6rFyxxGfgphZDMdDbKxx46lZGBeUx/B\r\npgSyxnp3Xgtfp0hpvwAM5rx+um2bDm1XsfCLiXjlN/zdgXneMWaK35KqXSs0EfBy\r\nlhDBIcRCjoA1AbKb0FzoE+oNapzf9NwJGXiuzz6WK0YW4ZP0p2o3xdJDuLNm9dtg\r\n9+53GuSu0GX6e2yl+0H0RafglvJgW7iGVl1ILyy2J9vVCrkL/T0UBrIuQNwJqE0H\r\nX6JfdAlppMDBhmJzm9yHWFwob8IygH59Xqmm0dVqzPhlck1Sm4KmZZ18aWMw\r\n-----END CERTIFICATE-----",
-      "signedAtUtc": "2026-09-12T11:30:56.0217382Z",
-      "signatureValue": "FVTvfY0uWIF5F6xgqAM/AQSwT02FGCmg9Zbr6acIICZVGtjU/uobzYY6gSdqbRbgd77eTZFA76gWeHxiRlbTtbBdv8CavWxF303IHl8zuBVako/v5voXXPkMM8qIxEPYYBor5kptueFXhiHOgAJe69jS8W/yMI+jlltK6qv/hd+cNtpIf9ia0MagFMpmCAM3PhyYs/HGyYqJ5P26bs3IPIaL12rFkI06R+ni0+8xSZ+9v7XUbXC4+Nxc+JpHqQFaZMB0T0rVA2Ez+V+FJC786z5xS/SO2v/3axgSgkQczVW4maq6Ma9TQ/CBT3d4bfBvMa/17rU2Xsz92iRog9j1VjW0BuVcbW6ItHJgld5JkDr8tANJxl6VZBjJprbO2qJLuX8hmw4o1/0DvX4itoNET6dsQpz5mUlDj5ntIMLmPBQRIaIq3kW9nWTfbRVNRJK0Ocws5erd/g+1wKBTui3btusE6TuG+Nnpus8RfJ/bLo088qgsrENPqibB+EjDEbuK"
+      "signedAtUtc": "2026-11-10T06:34:17.6980637Z",
+      "signatureValue": "BPQ3hhMc/71w9y87lxzz78vZYiQ0pdsX/CavobpSXHPYfJcZFFHfd6z7GuTzCfGq3Wk6m02pZp/4S69bXmI1dTN8PYA88uesd14m7DhaPiA4XpndN7Em8XvisS452HCLTYZhqeFa88s5XcHXqECzHf7gDDm/G/RipGGBC9HO9aOFeRA3XJbzLJzxsVMumsJP/eskijpAPG0Ar5nm3nzhywwL9RgtfDr4jgC2CZJYlzycVI4FBHFy91nMSbER0yj7lZAZXSuznTgTecbFzxeOihkI8md+R3sk3RTo4YyRpX1jI6qRDrqqvT1ugnH1g2JTJv8uGGENwaaWdCEiLh4bUJLqOojHrJXqMecaNfC6afOSYVutxZdca6OeXs14zBhzCHBKGGqPJ6nTHR1D7l0aWUXgnIMtqPjfQyYBhZoaqCvFrWZUlZeBat4gWkbuqnwWS9ApJziyDGQlYG700E/oDHsnCVX3Qp03DcZpNvUGXrYZkYbpvWoh8+MieD7TE6Vw"
     }
   },
   "display": {
@@ -120,6 +120,40 @@
       }
     ],
     "releases": [
+      {
+        "version": "7.6.9",
+        "releaseTracks": [
+          "stable"
+        ],
+        "upstreamRelease": {
+          "sourceId": "powerShellGitHub",
+          "releaseTag": "v7.6.9"
+        },
+        "targetArtifacts": {
+          "PowerShell7-win-arm64-stable": {
+            "artifactId": "powershell7-win-arm64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "2157fb002178e606c2a5532c56647118d90d029742f04d4900a71e3b478c2363"
+                }
+              }
+            }
+          },
+          "PowerShell7-win-x64-stable": {
+            "artifactId": "powershell7-win-x64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "ce7484804c0f0ad4dda10c958e71acdaf7eebfb22505c1b480f89e0e9f1da94d"
+                }
+              }
+            }
+          }
+        }
+      },
       {
         "version": "7.6.6",
         "releaseTracks": [

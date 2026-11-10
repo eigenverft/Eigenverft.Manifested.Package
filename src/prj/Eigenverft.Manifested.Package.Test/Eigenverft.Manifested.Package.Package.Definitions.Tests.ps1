@@ -125,9 +125,9 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition.GitHubOwner | Should -Be 'ggml-org'
         $sourceDefinition.GitHubRepository | Should -Be 'llama.cpp'
         $result.PackageId | Should -Be 'llama-cpp-win-cpu-x64-stable'
-        $result.Package.version | Should -Be '11540'
-        $result.Package.releaseTag | Should -Be 'b11540'
-        $result.Package.artifactFiles[0].relativePath | Should -Be 'llama-b11540-bin-win-cpu-x64.zip'
+        $result.Package.version | Should -Be '12242'
+        $result.Package.releaseTag | Should -Be 'b12242'
+        $result.Package.artifactFiles[0].relativePath | Should -Be 'llama-b12242-bin-win-cpu-x64.zip'
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
         $result.Package.assigned.pathRegistration.source.use | Should -Be 'discovery.presence.commands'
         @($config.Definition.discovery.presence.files) | Should -Be @('llama-cli.exe', 'llama-server.exe', 'llama-quantize.exe', 'llama-bench.exe', 'llama-tokenize.exe')
@@ -145,25 +145,25 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'gitForWindowsGitHub' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'MinGit-2.56.0.2-arm64.zip'
+            'MinGit-2.56.0.4-arm64.zip'
         }
         else {
-            'MinGit-2.56.0.2-64-bit.zip'
+            'MinGit-2.56.0.4-64-bit.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '38b33dc6024026e3315cf88ab2cfea65205bbd7bb3a8e824bd21c8ad4fe609a7'
+            '70f7649f78088c1db1d2f3571ca46a04d5bef06e4e9d56d8ed7f9829e8c6c4db'
         }
         else {
-            'da35e72aa21c005a5a0d298cfbae110bc1609a815730ea0dde84b01a1b3cd3be'
+            'e3bf78351fe777fba47ddee5950082f8a98bb0f02604fdc7ba3ee2cb68ffa877'
         }
 
         $config.DefinitionId | Should -Be 'GitRuntime'
         $sourceDefinition.Kind | Should -Be 'githubRelease'
         $sourceDefinition.GitHubOwner | Should -Be 'git-for-windows'
         $sourceDefinition.GitHubRepository | Should -Be 'git'
-        $result.Package.version | Should -Be '2.56.0.2'
-        $result.Package.reportedVersion | Should -Be '2.56.0.windows.2'
-        $result.Package.releaseTag | Should -Be 'v2.56.0.windows.2'
+        $result.Package.version | Should -Be '2.56.0.4'
+        $result.Package.reportedVersion | Should -Be '2.56.0.windows.4'
+        $result.Package.releaseTag | Should -Be 'v2.56.0.windows.4'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.readiness.commandChecks[0].expectedValue | Should -Be '{reportedVersion}'
@@ -181,24 +181,24 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'gitHubCliGitHub' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'gh_2.102.0_windows_arm64.zip'
+            'gh_2.103.3_windows_arm64.zip'
         }
         else {
-            'gh_2.102.0_windows_amd64.zip'
+            'gh_2.103.3_windows_amd64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '5dcf12aa8525eabd0c46ec414f323ab6cf65229fc2cd46543cc705001bbaf223'
+            '197211c98687d7770ac331fe8a3b6c198c389108c1536cdbedf659fe4703e484'
         }
         else {
-            'ae64e556ecc240b200f7eba60d550e4bb60d78e860e69dd88c449405b86067f4'
+            '98d0cfa794721665d7973dd728c78aff7bd836d58f10f6d7a03568eccb0a22e0'
         }
 
         $config.DefinitionId | Should -Be 'GHCli'
         $sourceDefinition.Kind | Should -Be 'githubRelease'
         $sourceDefinition.GitHubOwner | Should -Be 'cli'
         $sourceDefinition.GitHubRepository | Should -Be 'cli'
-        $result.Package.version | Should -Be '2.102.0'
-        $result.Package.releaseTag | Should -Be 'v2.102.0'
+        $result.Package.version | Should -Be '2.103.3'
+        $result.Package.releaseTag | Should -Be 'v2.103.3'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.install.kind | Should -Be 'expandArchive'
@@ -217,22 +217,22 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'notepadPlusPlusGitHubRelease' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'npp.8.9.8.1.Installer.arm64.exe'
+            'npp.8.9.9.Installer.arm64.exe'
         }
         else {
-            'npp.8.9.8.1.Installer.x64.exe'
+            'npp.8.9.9.Installer.x64.exe'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'a53c5116b55ac93fedd7808e71096badecbf10a55f2be9b28b741591b8917a73'
+            '4d7bccb7d2f7c2c275369ec930332bea42061f97b1609e3bc4120652978addd1'
         }
         else {
-            '26f3bcced788fadbac4e7e577b430ea2ce6060cf3bcad993ef4612ecd7d743da'
+            'a18cfb33d616c8eecda0059604d40bdb9d607fbc4ede857c8be6e41986464367'
         }
 
         $config.DefinitionId | Should -Be 'NotepadPlusPlus'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/'
-        $result.Package.version | Should -Be '8.9.8.1'
+        $result.Package.version | Should -Be '8.9.9'
         $result.Package.assigned.install.kind | Should -Be 'nsisInstaller'
         $result.Package.assigned.install.targetDirectoryArgument.prefix | Should -Be '/D='
         $result.Package.discovery.existingInstall.searchLocations[0].kind | Should -Be 'windowsUninstallRegistryKey'
@@ -272,11 +272,11 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition.Kind | Should -Be 'githubRelease'
         $sourceDefinition.GitHubOwner | Should -Be 'ImageMagick'
         $sourceDefinition.GitHubRepository | Should -Be 'ImageMagick'
-        $result.Package.version | Should -Be '7.1.2.32'
-        $result.Package.reportedVersion | Should -Be '7.1.2-32'
-        $result.Package.artifactFiles[0].relativePath | Should -Be 'ImageMagick-7.1.2-32-Q16-HDRI-x64-dll.exe'
+        $result.Package.version | Should -Be '7.1.2.35'
+        $result.Package.reportedVersion | Should -Be '7.1.2-35'
+        $result.Package.artifactFiles[0].relativePath | Should -Be 'ImageMagick-7.1.2-35-Q16-HDRI-x64-dll.exe'
         $result.Package.artifactFiles[0].contentHash.algorithm | Should -Be 'sha256'
-        $result.Package.artifactFiles[0].contentHash.value | Should -Be '646486fcdfac4eb57a07eb69817a0f63ef505711109775b0c7a573119600ad4e'
+        $result.Package.artifactFiles[0].contentHash.value | Should -Be '32cc21fe23f7d7b7d9133905a2dc5aac94f574a07740911d948eb88b09a0b432'
         $result.Package.artifactFiles[0].publisherSignature.kind | Should -Be 'authenticode'
         $result.Package.artifactFiles[0].publisherSignature.subjectContains | Should -Be 'ImageMagick Studio LLC'
         @($result.Package.artifactFiles[0].acquisitionCandidates | ForEach-Object { $_.kind }) | Should -Be @('packageDepot', 'vendorDownload')
@@ -308,11 +308,11 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $config.DefinitionId | Should -Be 'SevenZip'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://github.com/ip7z/7zip/releases/download/'
-        $result.Package.version | Should -Be '26.04'
-        $result.Package.releaseTag | Should -Be '2604'
-        $result.Package.artifactFiles[0].relativePath | Should -Be '7z2604-x64.msi'
+        $result.Package.version | Should -Be '26.06'
+        $result.Package.releaseTag | Should -Be '2606'
+        $result.Package.artifactFiles[0].relativePath | Should -Be '7z2606-x64.msi'
         $result.Package.artifactFiles[0].contentHash.algorithm | Should -Be 'sha256'
-        $result.Package.artifactFiles[0].contentHash.value | Should -Be '0b01334a418654293513449f61d6bfc99e5196ca371e3c3dc961eda57cd535c6'
+        $result.Package.artifactFiles[0].contentHash.value | Should -Be '6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f'
         $result.Package.assigned.install.kind | Should -Be 'msiInstaller'
         $result.Package.assigned.install.targetDirectoryProperty.name | Should -Be 'INSTALLDIR'
         $result.Package.removed.operation.kind | Should -Be 'msiUninstaller'
@@ -331,23 +331,23 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'nodeJsRelease' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'node-v26.11.1-win-arm64.zip'
+            'node-v26.13.0-win-arm64.zip'
         }
         else {
-            'node-v26.11.1-win-x64.zip'
+            'node-v26.13.0-win-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '8dd03add3ed431eb436306f9abe946434bce928d2bf967b04117dc3755051208'
+            'a9427139595156ef484e1fb08957676e09d4232368dd1743a2a9f93f3d241b14'
         }
         else {
-            '97f36a8a9684ff0d3e35758b4610fef5b628a5880e96f2ccc11240e5daf9934e'
+            'dcc60d59a0746999f99064a01c020445d54d84228c691cdbf25b49ac3b59150a'
         }
 
         $config.DefinitionId | Should -Be 'NodeRuntime'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://nodejs.org/dist/'
-        $result.Package.version | Should -Be '26.11.1'
-        $result.Package.releaseTag | Should -Be 'v26.11.1'
+        $result.Package.version | Should -Be '26.13.0'
+        $result.Package.releaseTag | Should -Be 'v26.13.0'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
@@ -363,23 +363,23 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'dotNetBuilds' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'dotnet-sdk-10.0.401-win-arm64.zip'
+            'dotnet-sdk-10.0.403-win-arm64.zip'
         }
         else {
-            'dotnet-sdk-10.0.401-win-x64.zip'
+            'dotnet-sdk-10.0.403-win-x64.zip'
         }
         $expectedSha512 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '8272eaab6f06ad658b1976e19d88beed287a601f968b71d5c26b75d10587cf087665c599d2e136a911002f955c97f59aa8692581bbf6b8e7af5f82604c810256'
+            'f78ecd8b48e24fd72ee604687b75f1bbb81505e8343f7d52e4baf9ea32372557eb30e88facaaad195bf2646fcce117fd941e49da0d5bdee1d60d63d836968429'
         }
         else {
-            '24b670ad3d923bfcf47df6c3b034152398b42f6dbc388e10d783aee1cfb5e5817d399fc0ae2a12cfa822a55e61d34830ccb15c50ef6efee437ab874bb7c79430'
+            '7a114c318fa7f1d9822991b534b2814d0e78386ceda816b371f5141acefe741d87ccb606ede06cadac8f9ac5070e32b708a67bbd1619ff5e5a7858a27874ef48'
         }
 
         $config.DefinitionId | Should -Be 'DotNetSdk10'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://builds.dotnet.microsoft.com/dotnet/'
-        $result.Package.version | Should -Be '10.0.401'
-        $result.Package.releaseTag | Should -Be '10.0.12'
+        $result.Package.version | Should -Be '10.0.403'
+        $result.Package.releaseTag | Should -Be '10.0.14'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.algorithm | Should -Be 'sha512'
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha512
@@ -398,22 +398,22 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'cursorAgentCliLab' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'agent-cli-package-2026.10.01-e373342-win32-arm64.zip'
+            'agent-cli-package-2026.11.05-86047df-win32-arm64.zip'
         }
         else {
-            'agent-cli-package-2026.10.01-e373342-win32-x64.zip'
+            'agent-cli-package-2026.11.05-86047df-win32-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '3341c84d1de73461667df152967dc3a10394fb9792115cac1918457fe85c44b3'
+            '5f3672f3b855a7d8112fa330d05dcefee79f19d775da18973b7fe705c93fc64a'
         }
         else {
-            '31896ce9a43f63c8ae7ff3c4bee868213d6d02d60fb49908bef6dc91d582f6ee'
+            'c886cf57681e596163318814d1ec559b10ce81ca2d050aab7a6ad12592840184'
         }
 
         $config.DefinitionId | Should -Be 'CursorCli'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://downloads.cursor.com/lab/'
-        $result.Package.version | Should -Be '2026.10.01-e373342'
+        $result.Package.version | Should -Be '2026.11.05-86047df'
         $result.Package.assigned.install.kind | Should -Be 'expandArchive'
         $result.Package.assigned.install.expandedRoot | Should -Be 'dist-package'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
@@ -427,8 +427,8 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
     It 'loads the shipped materialized npm definitions without authored package-file acquisition' {
 
         $cases = @(
-            [pscustomobject]@{ DefinitionId = 'CodexCli'; PackageSpec = '@openai/codex@{version}'; Version = '0.162.1'; Command = 'codex'; RelativePath = 'codex.cmd'; Dependencies = @('VisualCppRedistributable', 'NodeRuntime') }
-            [pscustomobject]@{ DefinitionId = 'OpenCodeCli'; PackageSpec = 'opencode-ai@{version}'; Version = '1.18.35'; Command = 'opencode'; RelativePath = 'opencode.cmd'; Dependencies = @('NodeRuntime') }
+            [pscustomobject]@{ DefinitionId = 'CodexCli'; PackageSpec = '@openai/codex@{version}'; Version = '0.167.0'; Command = 'codex'; RelativePath = 'codex.cmd'; Dependencies = @('VisualCppRedistributable', 'NodeRuntime') }
+            [pscustomobject]@{ DefinitionId = 'OpenCodeCli'; PackageSpec = 'opencode-ai@{version}'; Version = '1.19.5'; Command = 'opencode'; RelativePath = 'opencode.cmd'; Dependencies = @('NodeRuntime') }
         )
 
         foreach ($case in $cases) {
@@ -469,19 +469,19 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $latest.PackageVersionSelectionSource | Should -Be 'definition'
         $latest.PackageVersionSelector | Should -Be 'latestByVersion'
         $latest.PackageVersionOrderingKind | Should -Be 'normalVersion'
-        $latest.Package.version | Should -Be '1.18.35'
+        $latest.Package.version | Should -Be '1.19.5'
 
         $explicitLatest = New-PackageResult -PackageConfig $config -PackageVersionSelector 'latestByVersion'
         $explicitLatest = Resolve-PackagePackage -PackageResult $explicitLatest
         $explicitLatest.PackageVersionSelectionSource | Should -Be 'command'
         $explicitLatest.PackageVersionSelector | Should -Be 'latestByVersion'
-        $explicitLatest.Package.version | Should -Be '1.18.35'
+        $explicitLatest.Package.version | Should -Be '1.19.5'
 
         $previous = New-PackageResult -PackageConfig $config -PackageVersionSelector 'previousByVersion'
         $previous = Resolve-PackagePackage -PackageResult $previous
         $previous.PackageVersionSelectionSource | Should -Be 'command'
         $previous.PackageVersionSelector | Should -Be 'previousByVersion'
-        $previous.Package.version | Should -Be '1.18.33'
+        $previous.Package.version | Should -Be '1.18.35'
 
         $pinned = New-PackageResult -PackageConfig $config -PackageVersionSelector '1.14.46'
         $pinned = Resolve-PackagePackage -PackageResult $pinned
@@ -503,10 +503,10 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
 
         $result.PackageVersionSelectionSource | Should -Be 'command'
         $result.PackageVersionSelector | Should -Be 'previousByVersion'
-        $result.Package.version | Should -Be '2.56.0.1'
-        $result.Package.reportedVersion | Should -Be '2.56.0.windows.1'
-        $result.Package.releaseTag | Should -Be 'v2.56.0.windows.1'
-        $result.Package.artifactFiles[0].relativePath | Should -Match 'MinGit-2\.56\.0-'
+        $result.Package.version | Should -Be '2.56.0.2'
+        $result.Package.reportedVersion | Should -Be '2.56.0.windows.2'
+        $result.Package.releaseTag | Should -Be 'v2.56.0.windows.2'
+        $result.Package.artifactFiles[0].relativePath | Should -Match 'MinGit-2\.56\.0\.2-'
     }
 
     It 'pins exact GitRuntime MinGit rebuild versions and keeps template paths distinct' {
@@ -516,9 +516,14 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $latest = New-PackageResult -PackageConfig $config
         $latest = Resolve-PackagePackage -PackageResult $latest
         $latest = Resolve-PackagePaths -PackageResult $latest
-        $latest.Package.version | Should -Be '2.56.0.2'
-        $latest.PackageDepotRelativeDirectory | Should -Match '\\2\.56\.0\.2\\'
-        Resolve-PackageTemplateText -Text '{reportedVersion}' -PackageConfig $config -Package $latest.Package | Should -Be '2.56.0.windows.2'
+        $latest.Package.version | Should -Be '2.56.0.4'
+        $latest.PackageDepotRelativeDirectory | Should -Match '\\2\.56\.0\.4\\'
+        Resolve-PackageTemplateText -Text '{reportedVersion}' -PackageConfig $config -Package $latest.Package | Should -Be '2.56.0.windows.4'
+
+        $firstBuild = New-PackageResult -PackageConfig $config -PackageVersionSelector '2.56.0.1'
+        $firstBuild = Resolve-PackagePackage -PackageResult $firstBuild
+        $firstBuild.Package.reportedVersion | Should -Be '2.56.0.windows.1'
+        $firstBuild.Package.artifactFiles[0].relativePath | Should -Match 'MinGit-2\.56\.0-'
 
         $pin25502 = New-PackageResult -PackageConfig $config -PackageVersionSelector '2.55.0.2'
         $pin25502 = Resolve-PackagePackage -PackageResult $pin25502

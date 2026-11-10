@@ -5,8 +5,8 @@
     "publisherId": "Eigenverft",
     "publisherName": "Eigenverft",
     "definitionId": "DotNetSdk10",
-    "definitionRevision": 10,
-    "publishedAtUtc": "2026-09-12T11:30:12.9015120Z",
+    "definitionRevision": 11,
+    "publishedAtUtc": "2026-11-10T06:30:37Z",
     "depotNamespace": "evf",
     "definitionSignature": {
       "kind": "signed",
@@ -16,8 +16,8 @@
       "signerDisplayName": "Eigenverft Package Catalog Signing",
       "certificateSubject": "CN=Eigenverft Package Catalog Signing, O=Eigenverft, OU=Package Catalog",
       "certificatePem": "-----BEGIN CERTIFICATE-----\r\nMIIEeTCCAuGgAwIBAgIIKol+V7w5VAwwDQYJKoZIhvcNAQELBQAwXDEYMBYGA1UE\r\nCxMPUGFja2FnZSBDYXRhbG9nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQD\r\nEyJFaWdlbnZlcmZ0IFBhY2thZ2UgQ2F0YWxvZyBTaWduaW5nMB4XDTI2MDUyNjE3\r\nMDYyMFoXDTM2MDUyNzE3MDYyMFowXDEYMBYGA1UECxMPUGFja2FnZSBDYXRhbG9n\r\nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQDEyJFaWdlbnZlcmZ0IFBhY2th\r\nZ2UgQ2F0YWxvZyBTaWduaW5nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKC\r\nAYEAy74Y0qaGfXBpOhivaSkusxGbSTYxSM3XS63ZndgsJe1GFfbuxfoOgq4Qe9Ll\r\nDw/2lvtToiNeZy08mnVp+NJE9qJUGESZDNoHkR2BniaPW5AlEtTnsclDlbkpuJyG\r\nW4AIUD7Q4ZO+HDy8N/UTmhG0j1p69Q5eXvonkDt62Md7J24C8UXr4nSk13jFo7+Z\r\nBVln3lGes2CK+OYGF/XT3oYEXZRBTW34cobaYbNPGmLm9L+D0UArm0bMrbpRkatP\r\nH1FT6zt4DVQpb1yb3TJKKwuJEdGFPwrRb1SvV7Ni+SJZcGZyHL9KxXlJ5Vg6sfVh\r\nGUu32qmNs8YHfaelPDgWSV4pDX7nyOp1xUud3nBhCHoFcovc21UCTjVUdUfJEBKU\r\ngZkJ76CobCBrNCXImkUe7h2uSxH4MVoyiciEdjuek1l2dI2MxeaqtljKi3dg8QgM\r\nWCOo3I4wQEku4QXAKGZBR3Od40jeBxdOJIIa4OuXcc/MXJZjKOi4OXyncZwf93Vb\r\niNkBAgMBAAGjPzA9MAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud\r\nDgQWBBQQy2kfDvCtojoANV2gIE6JLPhm4TANBgkqhkiG9w0BAQsFAAOCAYEAAU35\r\nPuA16j1nKX4ADmZEi77ho+73XhXXT6YRzo+8iVfx5B/VzJCaEsWzjg1qoPWV+QhY\r\nh3Jrd38pZNBiaTeSCu6f0H7jbjBfHlhOD5878OpJSXe35BG54SQyyAIsw6nAr+AT\r\n9YaQppDrAq/psrPaFVl+70s6uMnop+EDd717eifkSORZO303PraoIn1ZHNcAN5iN\r\n+cSCSp3HBpFjau+X0565543Z6O7OgSeHa6rFyxxGfgphZDMdDbKxx46lZGBeUx/B\r\npgSyxnp3Xgtfp0hpvwAM5rx+um2bDm1XsfCLiXjlN/zdgXneMWaK35KqXSs0EfBy\r\nlhDBIcRCjoA1AbKb0FzoE+oNapzf9NwJGXiuzz6WK0YW4ZP0p2o3xdJDuLNm9dtg\r\n9+53GuSu0GX6e2yl+0H0RafglvJgW7iGVl1ILyy2J9vVCrkL/T0UBrIuQNwJqE0H\r\nX6JfdAlppMDBhmJzm9yHWFwob8IygH59Xqmm0dVqzPhlck1Sm4KmZZ18aWMw\r\n-----END CERTIFICATE-----",
-      "signedAtUtc": "2026-09-12T11:30:56.6526459Z",
-      "signatureValue": "OwtQHJH5hk7gHRk7QszePdNm8HF2UULurCe6cQrpDqISjO0EAPbNtDAbzzI0M7KSzmIjaYz83glp09oYpj9tH1bNSVEFwtLKR2xvC6E5HEimy4lAz9g8E0ib0v3jyM194mR+BkDnRa+h2g1OYEY+AZ3zSG2Jhv12DrOof4/IqUzUj4ht0zW7rj9YBk0d/1oZFGVWjSOi8ZNPArog1G5Q2yeH6N/A5rzYYx1y7lpeqDwIK6PRQmS2Xx+U0zLh0DjvTHUHSir5e0bNEitfSe4PipV5Edph3IGrqRR9FeUBnYhrOG6I5kHXUNimEz6oOILtWK7+mx66JTTObsPsTe9lVLbv5FeNy+ip+9x2xym3TdyrjeE7Fh9Br2sJs4vweE1W9iyfUjkFM5gr1vYDQMR2O97q6LVMzRwx0kMaf/1v6QgLd4kV85WyXhIZu4apACGOWvc0NcC3F5lcLEmg9LATUGwtOjiAMYek8NoPxmAblWxeDV3ILAFggN0cMqhoWq6J"
+      "signedAtUtc": "2026-11-10T06:34:19.1069173Z",
+      "signatureValue": "gJGXp8fcNAPKWm4PJoiBchQK27bM4U11SH3LybCJP2mNRXgsCmWS/Kwj+C4sWmAK/kZNYJWuPG0D1rONyarTSimSCctUW/mssyKcbayssh5KSz+aGuQqGb3665MkxsWv63v6CC4qdmR/O3B1xXeG4l1BJWM7T8jcTpPuuD66nHRnlV+cOpw5RD/kg4z7fdzNb8cD9n7rymhTLN8GFLJD0FL0cBvoFUf8SvVkWraqR/UYs/CKnPjBg8TEjozzNcGNrlqFdUaGlS7Ale63eR8ZabVzTMv4yk1Z/KXBNSuZEA42DdLXyl5i0urMO8XjeBTNO+8yv3ww731+fe+HI53ILorymsfBS4Q9/T1/y5WYlPRqpzbfiA5cDSOjHNZ/XSZXpiRnPtucUj86lpJ2raJCev8pyPYNCs8Nsw2Y6bpCdnnS/vowpV1v3F962bsr2gGUaXFS+NE7yS7tVgm3NIx52fjtpxj0j+5H1rDs/qbr/xuutHZrq0imFGX6NvWi5YqN"
     }
   },
   "display": {
@@ -121,6 +121,40 @@
       }
     ],
     "releases": [
+      {
+        "version": "10.0.403",
+        "releaseTracks": [
+          "stable"
+        ],
+        "upstreamRelease": {
+          "sourceId": "dotNetBuilds",
+          "releaseTag": "10.0.14"
+        },
+        "targetArtifacts": {
+          "DotNetSdk10-win-x64-stable": {
+            "artifactId": "dotnet-sdk10-win-x64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha512",
+                  "value": "7a114c318fa7f1d9822991b534b2814d0e78386ceda816b371f5141acefe741d87ccb606ede06cadac8f9ac5070e32b708a67bbd1619ff5e5a7858a27874ef48"
+                }
+              }
+            }
+          },
+          "DotNetSdk10-win-arm64-stable": {
+            "artifactId": "dotnet-sdk10-win-arm64-stable",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha512",
+                  "value": "f78ecd8b48e24fd72ee604687b75f1bbb81505e8343f7d52e4baf9ea32372557eb30e88facaaad195bf2646fcce117fd941e49da0d5bdee1d60d63d836968429"
+                }
+              }
+            }
+          }
+        }
+      },
       {
         "version": "10.0.401",
         "releaseTracks": [

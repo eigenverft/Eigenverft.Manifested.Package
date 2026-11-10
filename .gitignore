@@ -376,3 +376,6 @@ AGENTS.md
 AGENTS/
 .agents/**/*
 
+# Local product work history
+docs/*/workhistory.md
+

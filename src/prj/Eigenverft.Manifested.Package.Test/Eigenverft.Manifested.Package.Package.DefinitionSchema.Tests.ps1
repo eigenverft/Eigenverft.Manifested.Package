@@ -14,23 +14,23 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - defini
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'pythonNuGetPackage' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'pythonarm64.3.15.0.nupkg'
+            'pythonarm64.3.15.2.nupkg'
         }
         else {
-            'python.3.15.0.nupkg'
+            'python.3.15.2.nupkg'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '2a91e62271164122c228be401841e8193460f66f338029d025bcc566f39972ab'
+            'aeb58f2bb6ba9a4cefacae6c23f720133f82bbdc91c8c9dc9a467d483a1a3534'
         }
         else {
-            '2f59399a704f1b7078606eca622992021fa4521058e25fdd09e55f8533f2a12e'
+            '294f5ed7ab97148fcbb57b8c06ba428f6d282c2bbaa266dbe3137284497998f0'
         }
 
         $config.DefinitionId | Should -Be 'PythonRuntime'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://api.nuget.org/v3-flatcontainer/'
-        $result.Package.version | Should -Be '3.15.0'
-        $result.Package.releaseTag | Should -Be '3.15.0'
+        $result.Package.version | Should -Be '3.15.2'
+        $result.Package.releaseTag | Should -Be '3.15.2'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.install.expandedRoot | Should -Be 'tools'
@@ -48,24 +48,24 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - defini
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'powerShellGitHub' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'PowerShell-7.6.6-win-arm64.zip'
+            'PowerShell-7.6.9-win-arm64.zip'
         }
         else {
-            'PowerShell-7.6.6-win-x64.zip'
+            'PowerShell-7.6.9-win-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'bbde9dda31d148415eccb5fbe1638e6400a144187b006e5b3fd8ec2f39d781be'
+            '2157fb002178e606c2a5532c56647118d90d029742f04d4900a71e3b478c2363'
         }
         else {
-            '02fe458be20493fbdf43f61ea20610b811ee6c738ab1676c61b9cfcd1a33c860'
+            'ce7484804c0f0ad4dda10c958e71acdaf7eebfb22505c1b480f89e0e9f1da94d'
         }
 
         $config.DefinitionId | Should -Be 'PowerShell7'
         $sourceDefinition.Kind | Should -Be 'githubRelease'
         $sourceDefinition.GitHubOwner | Should -Be 'PowerShell'
         $sourceDefinition.GitHubRepository | Should -Be 'PowerShell'
-        $result.Package.version | Should -Be '7.6.6'
-        $result.Package.releaseTag | Should -Be 'v7.6.6'
+        $result.Package.version | Should -Be '7.6.9'
+        $result.Package.releaseTag | Should -Be 'v7.6.9'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
