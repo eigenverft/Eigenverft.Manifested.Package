@@ -139,7 +139,7 @@ Invoke-Package -DefinitionId SevenZip -DesiredState Removed
 
 `Invoke-PackageDepotMaterialize` materializes every already signed-and-trusted definition available for the current platform, including its dependencies and complete artifact file set. Trusted scope is the default and normal execution does not prompt for confirmation; use `-WhatIf` to preview because a trusted catalog can include multi-gigabyte runtimes or models. The explicit `-AcceptUnknownSigningKey` switch additionally accepts signed root definitions whose key is not yet trusted; unsigned and blocked root definitions remain excluded, while dependency trust follows the existing package policy. The command never prunes depot files. Use `-PublisherId`, `-Tag`, or `-ExcludeDefinitionId` to narrow the run.
 
-> **Maintainer note — self-referential bootstrap:** `EigenverftManifestedPackage` intentionally materializes an already published `Eigenverft.Manifested.Package` module so a clean or offline machine can bootstrap the package engine itself. Publish the module version first, then add that exact existing version to the package definition and sign the new definition revision. A versioned release entry and its depot paths are immutable: never change artifact hashes or URLs under an existing `release.version`, and never use `refs/heads/main` for versioned Bootstrap artifacts; use an immutable tag or commit whose bytes match the authored hashes.
+> **Maintainer note — self-referential bootstrap:** `EigenverftManifestedPackage` intentionally materializes an already published `Eigenverft.Manifested.Package` module so a clean or offline machine can bootstrap the package engine itself. Publish the module version first, then add that exact existing version to the package definition and sign the new definition revision. A versioned release entry and its depot paths are immutable: never change artifact hashes or URLs under an existing `release.version`, and never use `refs/heads/main` for versioned Bootstrap artifacts. Use immutable tag or commit URLs, or extract the bootstrap files from the version-pinned nupkg with `archiveEntry` candidates and independently verified entry hashes. Hash the actual distributed bytes, including their line endings.
 
 ### 🤝 Team member — share or NAS
 
@@ -322,6 +322,8 @@ To add an installed documentation page, copy `Documentation\DocTemplate.html`, r
 `DocTemplate.html` is also a portable bootstrap guide for unrelated projects. Its visible Markdown contains the complete relative file layout, npm, LibMan/repository-manifest, and verified direct-download acquisition choices, canonical license mappings, exact neutral project-owned CSS/JavaScript sources, page-authoring rules, visual quirks, and offline validation checklist. It deliberately does not prescribe how another product opens its documentation.
 
 **`Get-PackageDefinitionAuthoringGuide`** prints the active authoring endpoint, schema path, validation workflow, signing steps, and trusted catalog checks for maintainers writing package-definition JSON.
+
+For repository maintainers, [refreshing the signed package catalog](docs/eigenverft-manifested-package/developer/catalog-maintenance.md) explains upstream evidence, immutable release history, offline bootstrap files, validation, and signing.
 
 ---
 
