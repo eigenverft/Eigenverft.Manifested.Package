@@ -710,4 +710,19 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $file.contentHash.value | Should -Be '1161ab3a843639b8551f28cd0b2c054dbb8da76efcb19dc313f01aa6485fc105'
         $file.publisherSignature.subjectContains | Should -Be 'Microsoft Corporation'
     }
+
+    It 'pins the already-published offline package seed and its independent companion artifacts' {
+        $config = Get-PackageConfig -DefinitionId 'EigenverftManifestedPackage'
+        $release = $config.Definition.artifacts.releases[0]
+        $release.version | Should -Be '1.20266.29712'
+        $files = $release.targetArtifacts.'EigenverftManifestedPackage-psmodule-stable'.artifactFiles
+        $files.package.contentHash.value | Should -Be 'e697403b2e69ae0733e16a4f11a4cb7623abd8666452894ba6d6cf66feb11a53'
+        $files.packageManagementPackage.contentHash.value | Should -Be '7e1f8a75b6bc8a83d8abff79f6690fc1dfbd534fd3e5733d97e19bcb5954c13e'
+        $files.powerShellGetPackage.relativePath | Should -Be 'PowerShellGet.2.2.6.nupkg'
+        $files.powerShellGetPackage.contentHash.value | Should -Be 'b990e99a41892c9fb3f3b2bf7def0ca73324046dc898d9f3d4bdb432c44bd4fd'
+        $files.bootstrapCommand.contentHash.value | Should -Be '9dee42a1d223176c28b656099b3965d97cd805032709eddef01dfd89ddca183b'
+        $files.bootstrapPowerShell.contentHash.value | Should -Be '5e15297b0c07899a9e2a73e3fc1b81b921cf6cb4e1516b2567429d2ce6a76e5a'
+        $previous = $config.Definition.artifacts.releases | Where-Object version -eq '1.20265.53356'
+        $previous.targetArtifacts.'EigenverftManifestedPackage-psmodule-stable'.artifactFiles.powerShellGetPackage.contentHash.value | Should -Be '6b8cebf2a464eaeb31b0a6d627355c30d9d1899dba0ce3bdd0d4e7afca148673'
+    }
 }
