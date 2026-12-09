@@ -700,4 +700,14 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
         $result.Package.assigned.install.kind | Should -Be 'expandArchive'
     }
+
+    It 'selects the refreshed signed VS Code user installer' {
+        $config = Get-PackageConfig -DefinitionId 'VSCodeUser'
+        $release = $config.Definition.artifacts.releases[0]
+        $release.version | Should -Be '1.150.0'
+        $file = $release.targetArtifacts.windows_user_x64.artifactFiles.package
+        $file.relativePath | Should -Be 'VSCodeUserSetup-x64-1.150.0.exe'
+        $file.contentHash.value | Should -Be '1161ab3a843639b8551f28cd0b2c054dbb8da76efcb19dc313f01aa6485fc105'
+        $file.publisherSignature.subjectContains | Should -Be 'Microsoft Corporation'
+    }
 }
