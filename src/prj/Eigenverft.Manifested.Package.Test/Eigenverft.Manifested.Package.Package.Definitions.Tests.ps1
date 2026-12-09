@@ -363,23 +363,23 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'dotNetBuilds' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'dotnet-sdk-10.0.403-win-arm64.zip'
+            'dotnet-sdk-10.0.405-win-arm64.zip'
         }
         else {
-            'dotnet-sdk-10.0.403-win-x64.zip'
+            'dotnet-sdk-10.0.405-win-x64.zip'
         }
         $expectedSha512 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'f78ecd8b48e24fd72ee604687b75f1bbb81505e8343f7d52e4baf9ea32372557eb30e88facaaad195bf2646fcce117fd941e49da0d5bdee1d60d63d836968429'
+            'a96be4113967276934d3824b673339ed64eb1ec5420b101540453b7d47a235597885541de1cd0aba92d6b7ddb287d98681dbc9fa017cf431a66ec7dd20e6b8be'
         }
         else {
-            '7a114c318fa7f1d9822991b534b2814d0e78386ceda816b371f5141acefe741d87ccb606ede06cadac8f9ac5070e32b708a67bbd1619ff5e5a7858a27874ef48'
+            '0f6f74b00a3a610520f722ae54ef00fdd5039df797eae23f42ed705a0d7d156759ca4aedbf888f5039d60d75e9a547e330e03e3f73a567a06c519fb09237c282'
         }
 
         $config.DefinitionId | Should -Be 'DotNetSdk10'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://builds.dotnet.microsoft.com/dotnet/'
-        $result.Package.version | Should -Be '10.0.403'
-        $result.Package.releaseTag | Should -Be '10.0.14'
+        $result.Package.version | Should -Be '10.0.405'
+        $result.Package.releaseTag | Should -Be '10.0.16'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.algorithm | Should -Be 'sha512'
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha512
