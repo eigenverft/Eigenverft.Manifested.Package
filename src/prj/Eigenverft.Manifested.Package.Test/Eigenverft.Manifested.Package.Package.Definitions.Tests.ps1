@@ -673,4 +673,13 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $pinned.Package.artifactFiles[0].acquisitionCandidates[1].sourceId | Should -Be 'huggingFaceDownload'
         $config.Definition.artifacts.sources.huggingFaceDownload.baseUri | Should -Match '/4ca720788d1e01f1bff70c033e0d0028fd02e502/$'
     }
+
+    It 'authors the current HarfBuzz release for both Windows targets' {
+        $config = Get-PackageConfig -DefinitionId 'HarfBuzzCli'
+        $release = $config.Definition.artifacts.releases[0]
+        $release.version | Should -Be '15.2.0'
+        $release.upstreamRelease.releaseTag | Should -Be '15.2.0'
+        $release.targetArtifacts.'HarfBuzzCli-win64-stable'.artifactFiles.package.contentHash.value | Should -Be '43c087782785cb87eb487e4347daa48952983551ab66a497fef680717c43f671'
+        $release.targetArtifacts.'HarfBuzzCli-win32-stable'.artifactFiles.package.contentHash.value | Should -Be '121783f045795c4d5fb24bc0fbb7458cb542184dfde4528eeb09cd8d28ce815c'
+    }
 }
