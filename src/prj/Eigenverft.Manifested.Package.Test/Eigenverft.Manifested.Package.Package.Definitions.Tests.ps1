@@ -561,13 +561,13 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
     It 'pins the VC++ payload and requires at least the selected runtime version' {
         $config = Get-PackageConfig -DefinitionId 'VisualCppRedistributable'
         $result = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config)
-        $result.Package.version | Should -Be '14.51.36247.0'
-        $result.Package.artifactFiles[0].contentHash.value | Should -Be '843068991daaa1f73ad9f6239bce4d0f6a07a51f18c37ea2a867e9beca71295c'
-        $result.Package.artifactFiles[0].acquisitionCandidates[1].url | Should -Be 'https://download.visualstudio.microsoft.com/download/pr/ebdab8e5-1d7b-4d9f-a11b-cbb1720c3b12/843068991DAAA1F73AD9F6239BCE4D0F6A07A51F18C37EA2A867E9BECA71295C/VC_redist.x64.exe'
+        $result.Package.version | Should -Be '14.52.37025.0'
+        $result.Package.artifactFiles[0].contentHash.value | Should -Be '7aca0477c32519e54d888102ecf02495c8c05f83d61858a73bf75958ddc29835'
+        $result.Package.artifactFiles[0].acquisitionCandidates[1].url | Should -Be 'https://download.visualstudio.microsoft.com/download/pr/abe25094-a33b-4d5d-8ada-f9e2e1bdd7a0/7ACA0477C32519E54D888102ECF02495C8C05F83D61858A73BF75958DDC29835/VC_redist.x64.exe'
         $result.Package.artifactFiles[0].publisherSignature.subjectContains | Should -Be 'Microsoft Corporation'
         $result.Package.readiness.registryChecks[1].expectedValue | Should -Be '{version}'
         $expected = Resolve-PackageTemplateText -Text $result.Package.readiness.registryChecks[1].expectedValue -PackageConfig $config -Package $result.Package
-        Test-PackageReadinessValueComparison -ActualValue 'v14.51.36247.0' -ExpectedValue $expected -Operator '>=' | Should -BeTrue
+        Test-PackageReadinessValueComparison -ActualValue 'v14.52.37025.0' -ExpectedValue $expected -Operator '>=' | Should -BeTrue
         Test-PackageReadinessValueComparison -ActualValue 'v14.50.35719.0' -ExpectedValue $expected -Operator '>=' | Should -BeFalse
 
         $original = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '14.0')

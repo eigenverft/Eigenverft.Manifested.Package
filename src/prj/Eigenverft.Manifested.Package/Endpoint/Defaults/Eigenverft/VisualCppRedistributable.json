@@ -5,8 +5,8 @@
     "publisherId": "Eigenverft",
     "publisherName": "Eigenverft",
     "definitionId": "VisualCppRedistributable",
-    "definitionRevision": 8,
-    "publishedAtUtc": "2026-09-29T04:14:05Z",
+    "definitionRevision": 9,
+    "publishedAtUtc": "2026-12-09T22:08:56Z",
     "depotNamespace": "evf",
     "definitionSignature": {
       "kind": "signed",
@@ -16,8 +16,8 @@
       "signerDisplayName": "Eigenverft Package Catalog Signing",
       "certificateSubject": "CN=Eigenverft Package Catalog Signing, O=Eigenverft, OU=Package Catalog",
       "certificatePem": "-----BEGIN CERTIFICATE-----\r\nMIIEeTCCAuGgAwIBAgIIKol+V7w5VAwwDQYJKoZIhvcNAQELBQAwXDEYMBYGA1UE\r\nCxMPUGFja2FnZSBDYXRhbG9nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQD\r\nEyJFaWdlbnZlcmZ0IFBhY2thZ2UgQ2F0YWxvZyBTaWduaW5nMB4XDTI2MDUyNjE3\r\nMDYyMFoXDTM2MDUyNzE3MDYyMFowXDEYMBYGA1UECxMPUGFja2FnZSBDYXRhbG9n\r\nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQDEyJFaWdlbnZlcmZ0IFBhY2th\r\nZ2UgQ2F0YWxvZyBTaWduaW5nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKC\r\nAYEAy74Y0qaGfXBpOhivaSkusxGbSTYxSM3XS63ZndgsJe1GFfbuxfoOgq4Qe9Ll\r\nDw/2lvtToiNeZy08mnVp+NJE9qJUGESZDNoHkR2BniaPW5AlEtTnsclDlbkpuJyG\r\nW4AIUD7Q4ZO+HDy8N/UTmhG0j1p69Q5eXvonkDt62Md7J24C8UXr4nSk13jFo7+Z\r\nBVln3lGes2CK+OYGF/XT3oYEXZRBTW34cobaYbNPGmLm9L+D0UArm0bMrbpRkatP\r\nH1FT6zt4DVQpb1yb3TJKKwuJEdGFPwrRb1SvV7Ni+SJZcGZyHL9KxXlJ5Vg6sfVh\r\nGUu32qmNs8YHfaelPDgWSV4pDX7nyOp1xUud3nBhCHoFcovc21UCTjVUdUfJEBKU\r\ngZkJ76CobCBrNCXImkUe7h2uSxH4MVoyiciEdjuek1l2dI2MxeaqtljKi3dg8QgM\r\nWCOo3I4wQEku4QXAKGZBR3Od40jeBxdOJIIa4OuXcc/MXJZjKOi4OXyncZwf93Vb\r\niNkBAgMBAAGjPzA9MAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud\r\nDgQWBBQQy2kfDvCtojoANV2gIE6JLPhm4TANBgkqhkiG9w0BAQsFAAOCAYEAAU35\r\nPuA16j1nKX4ADmZEi77ho+73XhXXT6YRzo+8iVfx5B/VzJCaEsWzjg1qoPWV+QhY\r\nh3Jrd38pZNBiaTeSCu6f0H7jbjBfHlhOD5878OpJSXe35BG54SQyyAIsw6nAr+AT\r\n9YaQppDrAq/psrPaFVl+70s6uMnop+EDd717eifkSORZO303PraoIn1ZHNcAN5iN\r\n+cSCSp3HBpFjau+X0565543Z6O7OgSeHa6rFyxxGfgphZDMdDbKxx46lZGBeUx/B\r\npgSyxnp3Xgtfp0hpvwAM5rx+um2bDm1XsfCLiXjlN/zdgXneMWaK35KqXSs0EfBy\r\nlhDBIcRCjoA1AbKb0FzoE+oNapzf9NwJGXiuzz6WK0YW4ZP0p2o3xdJDuLNm9dtg\r\n9+53GuSu0GX6e2yl+0H0RafglvJgW7iGVl1ILyy2J9vVCrkL/T0UBrIuQNwJqE0H\r\nX6JfdAlppMDBhmJzm9yHWFwob8IygH59Xqmm0dVqzPhlck1Sm4KmZZ18aWMw\r\n-----END CERTIFICATE-----",
-      "signedAtUtc": "2026-09-29T04:18:37.9085025Z",
-      "signatureValue": "KLq54Fl21/U2+W6M+4fuEKiGSp1YUsCwgBxumxERqi1eQskEtFUqAx4NcWzcqOnBHI8pKtFP7p04vQe0YN2aRtIhO6kVQli2YgqN3TMTzEwO1R5aSpWYee4IoFaIU+Ohif7Z9I+ReBUj50t3Ngvakwynj2/A2TX5Z7SrDX8ncck0j5eXzF/gbA1EXa0dwuyrxMCA2k1BahakRPNQedkBeXWV6nZDZfhhl2LheQ1ZjygNqwMbCOvWIi5HNkQFhHmAQV8TmDdDSEH3nLH8qNXZnVirwfG2nZGV53xosVOkR6K1pvcvvfqfzLccUVtUGJeApUSaom7QtZrtBX7ZtD0jwLdBfTiH9a0UN44oW0ab9xmsVdzZdT88w8e3HEqgAKkAWcMZfzq6YSkd36UY7/70so7whMisMwBM6MNzp0d+T+i+1aAlGdETR3yMrQ7SRwIqZXHdnb7AWSJ5kBVthTy6laa/ZTzD4sgz9lwrFRED6O1e66FgPpgdfZVl94/MEqI/"
+      "signedAtUtc": "2026-12-09T22:08:56.7121718Z",
+      "signatureValue": "sos3yK0ig2drxSVPbdAd1RhTzhuN97cQi0fLgBneimfI50gbCPOvT0q+gTiwEnyak1Q9dkVk5HzTg1b65pDC6cVrlL3CtoakZCNdwUsls3+t8Egmfd7j0msBUiEJtlxwsl8VD3OniuZ3ToZaPdSpvDcBBbtwG5/1qrEt9tSEo8/7LbLJg0/gQYm6NgykyA7jrFh1O5/1Hhxj870EzbZ+PeBP/e6de309SGkpsG3GWWait7I34zDkeB/c/0WXU5q1IWnVDjvVLZimB1utlbOT1LT1hhL+3j1mI+GGno5U5HVHaRmsdpxPxE4VGeSosJON5ivHwgt3zMEhUDvzRUJwCbfe1FVV3L7pDiaY7Z3X9LSQOR3tu2OEu2ELsM0c4cX8I3GCJgefCYrlGAauzo6tP3AB5IbPaQj9xotrKwIvm+iLIo1YMG6rbkiCAvhFfguvqVNjm9EgQ5A/wnTYFHePpjDqvGSCmcWMdAjYFczQ0D/dX0wL6a4fqCwz3Tp5a9M3"
     }
   },
   "display": {
@@ -82,6 +82,47 @@
       }
     ],
     "releases": [
+      {
+        "version": "14.52.37025.0",
+        "releaseTracks": [
+          "stable"
+        ],
+        "targetArtifacts": {
+          "VisualCppRedistributable-x64-stable": {
+            "artifactId": "vc-runtime-x64-stable",
+            "artifactFiles": {
+              "package": {
+                "publisherSignature": {
+                  "kind": "authenticode",
+                  "requireValid": true,
+                  "subjectContains": "Microsoft Corporation"
+                },
+                "acquisitionCandidates": [
+                  {
+                    "kind": "packageDepot",
+                    "searchOrder": 100,
+                    "verification": {
+                      "mode": "optional"
+                    }
+                  },
+                  {
+                    "kind": "vendorDownload",
+                    "searchOrder": 900,
+                    "verification": {
+                      "mode": "required"
+                    },
+                    "url": "https://download.visualstudio.microsoft.com/download/pr/abe25094-a33b-4d5d-8ada-f9e2e1bdd7a0/7ACA0477C32519E54D888102ECF02495C8C05F83D61858A73BF75958DDC29835/VC_redist.x64.exe"
+                  }
+                ],
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "7aca0477c32519e54d888102ecf02495c8c05f83d61858a73bf75958ddc29835"
+                }
+              }
+            }
+          }
+        }
+      },
       {
         "version": "14.51.36247.0",
         "releaseTracks": [
