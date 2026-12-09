@@ -691,4 +691,13 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $expectedHash = if ($config.Architecture -eq 'arm64') { 'e182bd1026a6811c5ef22d8380dcc0bbb78006f752ee911f830f9b418e0da22f' } else { '97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc' }
         $pinned.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
     }
+
+    It 'selects the refreshed VS Code portable archives' {
+        $config = Get-PackageConfig -DefinitionId 'VSCodeRuntime'
+        $result = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config)
+        $result.Package.version | Should -Be '1.150.0'
+        $expectedHash = if ($config.Architecture -eq 'arm64') { 'd11de31a9b64ccad4461fc8cd5bc5dc8e974c9e28351e7ab626a357d7faebabb' } else { '8c9d11299e55e46248c344542a9aa0b4943297ff06665fed4c3033b1c6e30f01' }
+        $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
+        $result.Package.assigned.install.kind | Should -Be 'expandArchive'
+    }
 }
