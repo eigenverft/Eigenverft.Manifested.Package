@@ -145,25 +145,25 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'gitForWindowsGitHub' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'MinGit-2.56.0.4-arm64.zip'
+            'MinGit-2.56.1.2-arm64.zip'
         }
         else {
-            'MinGit-2.56.0.4-64-bit.zip'
+            'MinGit-2.56.1.2-64-bit.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '70f7649f78088c1db1d2f3571ca46a04d5bef06e4e9d56d8ed7f9829e8c6c4db'
+            '84ae1d8b39131a6ad363004a3681cc9fa7490ce8eb82bc4f956fa047a2701caf'
         }
         else {
-            'e3bf78351fe777fba47ddee5950082f8a98bb0f02604fdc7ba3ee2cb68ffa877'
+            'e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28'
         }
 
         $config.DefinitionId | Should -Be 'GitRuntime'
         $sourceDefinition.Kind | Should -Be 'githubRelease'
         $sourceDefinition.GitHubOwner | Should -Be 'git-for-windows'
         $sourceDefinition.GitHubRepository | Should -Be 'git'
-        $result.Package.version | Should -Be '2.56.0.4'
-        $result.Package.reportedVersion | Should -Be '2.56.0.windows.4'
-        $result.Package.releaseTag | Should -Be 'v2.56.0.windows.4'
+        $result.Package.version | Should -Be '2.56.1.2'
+        $result.Package.reportedVersion | Should -Be '2.56.1.windows.2'
+        $result.Package.releaseTag | Should -Be 'v2.56.1.windows.2'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.readiness.commandChecks[0].expectedValue | Should -Be '{reportedVersion}'
@@ -503,10 +503,10 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
 
         $result.PackageVersionSelectionSource | Should -Be 'command'
         $result.PackageVersionSelector | Should -Be 'previousByVersion'
-        $result.Package.version | Should -Be '2.56.0.2'
-        $result.Package.reportedVersion | Should -Be '2.56.0.windows.2'
-        $result.Package.releaseTag | Should -Be 'v2.56.0.windows.2'
-        $result.Package.artifactFiles[0].relativePath | Should -Match 'MinGit-2\.56\.0\.2-'
+        $result.Package.version | Should -Be '2.56.0.4'
+        $result.Package.reportedVersion | Should -Be '2.56.0.windows.4'
+        $result.Package.releaseTag | Should -Be 'v2.56.0.windows.4'
+        $result.Package.artifactFiles[0].relativePath | Should -Match 'MinGit-2\.56\.0\.4-'
     }
 
     It 'pins exact GitRuntime MinGit rebuild versions and keeps template paths distinct' {
@@ -516,9 +516,9 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $latest = New-PackageResult -PackageConfig $config
         $latest = Resolve-PackagePackage -PackageResult $latest
         $latest = Resolve-PackagePaths -PackageResult $latest
-        $latest.Package.version | Should -Be '2.56.0.4'
-        $latest.PackageDepotRelativeDirectory | Should -Match '\\2\.56\.0\.4\\'
-        Resolve-PackageTemplateText -Text '{reportedVersion}' -PackageConfig $config -Package $latest.Package | Should -Be '2.56.0.windows.4'
+        $latest.Package.version | Should -Be '2.56.1.2'
+        $latest.PackageDepotRelativeDirectory | Should -Match '\\2\.56\.1\.2\\'
+        Resolve-PackageTemplateText -Text '{reportedVersion}' -PackageConfig $config -Package $latest.Package | Should -Be '2.56.1.windows.2'
 
         $firstBuild = New-PackageResult -PackageConfig $config -PackageVersionSelector '2.56.0.1'
         $firstBuild = Resolve-PackagePackage -PackageResult $firstBuild
