@@ -398,22 +398,22 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'cursorAgentCliLab' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'agent-cli-package-2026.11.05-86047df-win32-arm64.zip'
+            'agent-cli-package-2026.12.04-3564be9-win32-arm64.zip'
         }
         else {
-            'agent-cli-package-2026.11.05-86047df-win32-x64.zip'
+            'agent-cli-package-2026.12.04-3564be9-win32-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '5f3672f3b855a7d8112fa330d05dcefee79f19d775da18973b7fe705c93fc64a'
+            '83516a5f4eb3233c78e4edb3e37f855fc47a905af6374b0664d314e2d465fd29'
         }
         else {
-            'c886cf57681e596163318814d1ec559b10ce81ca2d050aab7a6ad12592840184'
+            '5283233b102e2e03062aae863cf93f94a036666aa449940e76980107cdfa7b6b'
         }
 
         $config.DefinitionId | Should -Be 'CursorCli'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://downloads.cursor.com/lab/'
-        $result.Package.version | Should -Be '2026.11.05-86047df'
+        $result.Package.version | Should -Be '2026.12.04-3564be9'
         $result.Package.assigned.install.kind | Should -Be 'expandArchive'
         $result.Package.assigned.install.expandedRoot | Should -Be 'dist-package'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
