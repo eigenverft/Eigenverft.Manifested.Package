@@ -48,24 +48,24 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - defini
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'powerShellGitHub' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'PowerShell-7.6.9-win-arm64.zip'
+            'PowerShell-7.7.1-win-arm64.zip'
         }
         else {
-            'PowerShell-7.6.9-win-x64.zip'
+            'PowerShell-7.7.1-win-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '2157fb002178e606c2a5532c56647118d90d029742f04d4900a71e3b478c2363'
+            'b0717912547d5ec7c1cf02ab61543fe1034ac6d1e91a4bba96d317cab5b9fe42'
         }
         else {
-            'ce7484804c0f0ad4dda10c958e71acdaf7eebfb22505c1b480f89e0e9f1da94d'
+            '8f4c3878c8da9a5a599c23294fd585ab3c4269a4ec140cf18b7904cdca132a48'
         }
 
         $config.DefinitionId | Should -Be 'PowerShell7'
         $sourceDefinition.Kind | Should -Be 'githubRelease'
         $sourceDefinition.GitHubOwner | Should -Be 'PowerShell'
         $sourceDefinition.GitHubRepository | Should -Be 'PowerShell'
-        $result.Package.version | Should -Be '7.6.9'
-        $result.Package.releaseTag | Should -Be 'v7.6.9'
+        $result.Package.version | Should -Be '7.7.1'
+        $result.Package.releaseTag | Should -Be 'v7.7.1'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
@@ -688,4 +688,13 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - defini
         ('../evf' -match $pattern) | Should -BeFalse
     }
 
+
+    It 'retains the updated PowerShell 7.6 release as an explicit version' {
+        $config = Get-PackageConfig -DefinitionId 'PowerShell7'
+        $pinned = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '7.6.11')
+        $pinned.Package.version | Should -Be '7.6.11'
+        $pinned.Package.releaseTag | Should -Be 'v7.6.11'
+        $expectedHash = if ($config.Architecture -eq 'arm64') { 'ae726960c8259f5423cae95a2043c45550320077f4f24df5d75affc5f4d1e268' } else { '6be9b24d7675e053209e4c7a388f01524d95c8eb083523b45ee40523d91a463a' }
+        $pinned.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
+    }
 }
