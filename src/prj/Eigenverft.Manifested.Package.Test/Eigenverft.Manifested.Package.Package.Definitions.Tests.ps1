@@ -125,9 +125,9 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition.GitHubOwner | Should -Be 'ggml-org'
         $sourceDefinition.GitHubRepository | Should -Be 'llama.cpp'
         $result.PackageId | Should -Be 'llama-cpp-win-cpu-x64-stable'
-        $result.Package.version | Should -Be '12242'
-        $result.Package.releaseTag | Should -Be 'b12242'
-        $result.Package.artifactFiles[0].relativePath | Should -Be 'llama-b12242-bin-win-cpu-x64.zip'
+        $result.Package.version | Should -Be '13122'
+        $result.Package.releaseTag | Should -Be 'b13122'
+        $result.Package.artifactFiles[0].relativePath | Should -Be 'llama-b13122-bin-win-cpu-x64.zip'
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
         $result.Package.assigned.pathRegistration.source.use | Should -Be 'discovery.presence.commands'
         @($config.Definition.discovery.presence.files) | Should -Be @('llama-cli.exe', 'llama-server.exe', 'llama-quantize.exe', 'llama-bench.exe', 'llama-tokenize.exe')
@@ -650,4 +650,13 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         }
     }
 
+
+    It 'preserves the prior llama.cpp build and verifies the new archive digest' {
+        $config = Get-PackageConfig -DefinitionId 'LlamaCppRuntime'
+        $latest = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config)
+        $latest.Package.artifactFiles[0].contentHash.value | Should -Be '7e2282606ce9edbafb3956638bd74194cc6399f32b40f0c2515595be8ea4bc56'
+        $pinned = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '12242')
+        $pinned.Package.releaseTag | Should -Be 'b12242'
+        $pinned.Package.artifactFiles[0].contentHash.value | Should -Be '4723cd1f1b10169b6ca681f787ea37238e449b1c56538b4b90c71a82fad949a0'
+    }
 }
