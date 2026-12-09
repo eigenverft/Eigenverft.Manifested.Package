@@ -659,4 +659,18 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $pinned.Package.releaseTag | Should -Be 'b12242'
         $pinned.Package.artifactFiles[0].contentHash.value | Should -Be '4723cd1f1b10169b6ca681f787ea37238e449b1c56538b4b90c71a82fad949a0'
     }
+
+    It 'selects the updated Qwen 3.8 GGUF without changing the historical artifact pin' {
+        $config = Get-PackageConfig -DefinitionId 'Qwen38_27B_Q6_K_Model'
+        $latest = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config)
+        $latest.Package.version | Should -Be '3.8.0.1'
+        $latest.Package.reportedVersion | Should -Be '3.8.0'
+        $latest.Package.artifactFiles[0].relativePath | Should -Be 'Qwen3.8-27B-UD-Q6_K.gguf'
+        $latest.Package.artifactFiles[0].contentHash.value | Should -Be '6cac55f876015d6d4b94b1656d23f79f424ac9b583652aedf0633dba116576a8'
+        $latest.Package.artifactFiles[0].acquisitionCandidates[1].url | Should -Be 'https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q6_K.gguf'
+        $pinned = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '3.8.0')
+        $pinned.Package.artifactFiles[0].contentHash.value | Should -Be 'c9c206812fbe4ac7b76a729e25928b63f2ae89d37f69da7a71c20aec763cd436'
+        $pinned.Package.artifactFiles[0].acquisitionCandidates[1].sourceId | Should -Be 'huggingFaceDownload'
+        $config.Definition.artifacts.sources.huggingFaceDownload.baseUri | Should -Match '/4ca720788d1e01f1bff70c033e0d0028fd02e502/$'
+    }
 }
