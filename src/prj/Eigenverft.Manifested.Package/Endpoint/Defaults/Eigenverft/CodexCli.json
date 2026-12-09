@@ -5,8 +5,8 @@
     "publisherId": "Eigenverft",
     "publisherName": "Eigenverft",
     "definitionId": "CodexCli",
-    "definitionRevision": 21,
-    "publishedAtUtc": "2026-11-10T06:30:37Z",
+    "definitionRevision": 22,
+    "publishedAtUtc": "2026-12-09T22:03:11Z",
     "depotNamespace": "evf",
     "definitionSignature": {
       "kind": "signed",
@@ -16,8 +16,8 @@
       "signerDisplayName": "Eigenverft Package Catalog Signing",
       "certificateSubject": "CN=Eigenverft Package Catalog Signing, O=Eigenverft, OU=Package Catalog",
       "certificatePem": "-----BEGIN CERTIFICATE-----\r\nMIIEeTCCAuGgAwIBAgIIKol+V7w5VAwwDQYJKoZIhvcNAQELBQAwXDEYMBYGA1UE\r\nCxMPUGFja2FnZSBDYXRhbG9nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQD\r\nEyJFaWdlbnZlcmZ0IFBhY2thZ2UgQ2F0YWxvZyBTaWduaW5nMB4XDTI2MDUyNjE3\r\nMDYyMFoXDTM2MDUyNzE3MDYyMFowXDEYMBYGA1UECxMPUGFja2FnZSBDYXRhbG9n\r\nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQDEyJFaWdlbnZlcmZ0IFBhY2th\r\nZ2UgQ2F0YWxvZyBTaWduaW5nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKC\r\nAYEAy74Y0qaGfXBpOhivaSkusxGbSTYxSM3XS63ZndgsJe1GFfbuxfoOgq4Qe9Ll\r\nDw/2lvtToiNeZy08mnVp+NJE9qJUGESZDNoHkR2BniaPW5AlEtTnsclDlbkpuJyG\r\nW4AIUD7Q4ZO+HDy8N/UTmhG0j1p69Q5eXvonkDt62Md7J24C8UXr4nSk13jFo7+Z\r\nBVln3lGes2CK+OYGF/XT3oYEXZRBTW34cobaYbNPGmLm9L+D0UArm0bMrbpRkatP\r\nH1FT6zt4DVQpb1yb3TJKKwuJEdGFPwrRb1SvV7Ni+SJZcGZyHL9KxXlJ5Vg6sfVh\r\nGUu32qmNs8YHfaelPDgWSV4pDX7nyOp1xUud3nBhCHoFcovc21UCTjVUdUfJEBKU\r\ngZkJ76CobCBrNCXImkUe7h2uSxH4MVoyiciEdjuek1l2dI2MxeaqtljKi3dg8QgM\r\nWCOo3I4wQEku4QXAKGZBR3Od40jeBxdOJIIa4OuXcc/MXJZjKOi4OXyncZwf93Vb\r\niNkBAgMBAAGjPzA9MAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud\r\nDgQWBBQQy2kfDvCtojoANV2gIE6JLPhm4TANBgkqhkiG9w0BAQsFAAOCAYEAAU35\r\nPuA16j1nKX4ADmZEi77ho+73XhXXT6YRzo+8iVfx5B/VzJCaEsWzjg1qoPWV+QhY\r\nh3Jrd38pZNBiaTeSCu6f0H7jbjBfHlhOD5878OpJSXe35BG54SQyyAIsw6nAr+AT\r\n9YaQppDrAq/psrPaFVl+70s6uMnop+EDd717eifkSORZO303PraoIn1ZHNcAN5iN\r\n+cSCSp3HBpFjau+X0565543Z6O7OgSeHa6rFyxxGfgphZDMdDbKxx46lZGBeUx/B\r\npgSyxnp3Xgtfp0hpvwAM5rx+um2bDm1XsfCLiXjlN/zdgXneMWaK35KqXSs0EfBy\r\nlhDBIcRCjoA1AbKb0FzoE+oNapzf9NwJGXiuzz6WK0YW4ZP0p2o3xdJDuLNm9dtg\r\n9+53GuSu0GX6e2yl+0H0RafglvJgW7iGVl1ILyy2J9vVCrkL/T0UBrIuQNwJqE0H\r\nX6JfdAlppMDBhmJzm9yHWFwob8IygH59Xqmm0dVqzPhlck1Sm4KmZZ18aWMw\r\n-----END CERTIFICATE-----",
-      "signedAtUtc": "2026-11-10T06:34:20.0077662Z",
-      "signatureValue": "iRTpFm2b3OH5KN1Mx0K9n4MQasDA6IiSyJjT7lO+FUx4O/TOJWH4ZatpD5QRMmZuS5fDkOiuetlRyu/PBWorzk/cfy0XOoPx4K/ZG9cNsYnRAP3NycR+/Pt/Wl2Dq09kiQ7hY/S51tGmgBkdIa/AAj7jpasesnWY3qsOjXRhWCwcXFD4CKZYNu20vh4yYeNAcgB5fGbLt9wPh8w/dF0OmcFV96PWZzyyqMVnA6FZQS0is86+2fKUg7ksk7wFxBP4Js5h0lYG3jkBT3jmn7jdvU/a7S6Dmn51YYrlxO2KWabzXx8olR8xbbg4ZGTtSSp5ZCpnxwAPTwQcvb9hC9+g0Jel0ctxPrV+ANAAD9jknI+TRWPjvrIsP/W4fZzCu/FyaizazSvxZ4hjnBbbs6/1pMaHCbKAg2JiY8LleikIWJw73julk/DDW9tj54W5shiNW4/VCVvxesrFXVHRl7PbmTJ1NZ1cPDWqfksuM7z5IW2A12Mc6wy/byjJzs8p1Spi"
+      "signedAtUtc": "2026-12-09T22:03:12.5165745Z",
+      "signatureValue": "ChpzVRKCgSkudCNSPsMgBmN1JjtaBDlz/ECpa0HoqExgYVxlIUsjT6c/hUI9zDa0Jt1qQo3jZdTuvcyqxuWcYOq+EMzaNaFXq51iGJneqtxUhV9HloBrM3ZSMAOeTgYE8Jv0eiR/MUKOJCwUuEqb9MmlNeNNejjubuYry/E4N7uctG9bp+lTIo8AMzeD5MIhZS1ZBVUgvC6U9S6+T4RwecrqPkFf/+4j2+8SbRkGSxYTJodEIu8QL5AdJa5HQvg8G86gmNXndGYdxgf9VYVLuHmh6URFQM4ud8DpIMlfbLR6JgJLsRmsNYcjKKJTe5FAgzqqKafCgiE7mpUu0Q6mmleSBywzGdPb3/Vq7zeFL/QoUrrzH8AZjqyixFO02cBbQzWqOvX9BBaFhaH75T5F6fsTJbAJwohCTZxOIq/zi3yzvg5W0Q+wNiytQX7VVxBQ+PaC0QdiYpUA8PtiihhBHio/KTeHkfgUn2JnLHoWH6KPuwY5tqIhNtDdKIDRi9j4"
     }
   },
   "display": {
@@ -85,6 +85,20 @@
       }
     ],
     "releases": [
+      {
+        "version": "0.175.0",
+        "releaseTracks": [
+          "stable"
+        ],
+        "targetArtifacts": {
+          "CodexCli-win32-x64-stable": {
+            "artifactId": "codex-runtime-win32-x64-stable"
+          },
+          "CodexCli-win32-arm64-stable": {
+            "artifactId": "codex-runtime-win32-arm64-stable"
+          }
+        }
+      },
       {
         "version": "0.167.0",
         "releaseTracks": [
