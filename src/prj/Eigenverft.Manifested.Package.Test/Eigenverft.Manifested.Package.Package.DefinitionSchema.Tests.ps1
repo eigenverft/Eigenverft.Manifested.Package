@@ -14,23 +14,23 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - defini
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'pythonNuGetPackage' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'pythonarm64.3.15.2.nupkg'
+            'pythonarm64.3.15.3.nupkg'
         }
         else {
-            'python.3.15.2.nupkg'
+            'python.3.15.3.nupkg'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'aeb58f2bb6ba9a4cefacae6c23f720133f82bbdc91c8c9dc9a467d483a1a3534'
+            '9f9d2493f5c837b66fc02964881dc6a9679346f8198af0dcb02dee86fb6391bb'
         }
         else {
-            '294f5ed7ab97148fcbb57b8c06ba428f6d282c2bbaa266dbe3137284497998f0'
+            'eab0df8436d8edef599d8fabdc24364698441c26e066aa8428d29dba0c6de7b4'
         }
 
         $config.DefinitionId | Should -Be 'PythonRuntime'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://api.nuget.org/v3-flatcontainer/'
-        $result.Package.version | Should -Be '3.15.2'
-        $result.Package.releaseTag | Should -Be '3.15.2'
+        $result.Package.version | Should -Be '3.15.3'
+        $result.Package.releaseTag | Should -Be '3.15.3'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.install.expandedRoot | Should -Be 'tools'
@@ -696,5 +696,15 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - defini
         $pinned.Package.releaseTag | Should -Be 'v7.6.11'
         $expectedHash = if ($config.Architecture -eq 'arm64') { 'ae726960c8259f5423cae95a2043c45550320077f4f24df5d75affc5f4d1e268' } else { '6be9b24d7675e053209e4c7a388f01524d95c8eb083523b45ee40523d91a463a' }
         $pinned.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
+    }
+
+    It 'retains the updated Python 3.14 line and existing 3.13 pin' {
+        $config = Get-PackageConfig -DefinitionId 'PythonRuntime'
+        $pinned = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '3.14.11')
+        $pinned.Package.version | Should -Be '3.14.11'
+        $expectedHash = if ($config.Architecture -eq 'arm64') { '489926ee800e40f04a1f1193c781747cc6d19e226a97c7ad41f1fd1d247676f4' } else { '8a4fa1ea5416120d30b6488ac4757cd0ccca3f132e3b7da22d696ccad30090ae' }
+        $pinned.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
+        $older = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '3.13.17')
+        $older.Package.version | Should -Be '3.13.17'
     }
 }
