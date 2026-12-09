@@ -217,22 +217,22 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'notepadPlusPlusGitHubRelease' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'npp.8.9.9.Installer.arm64.exe'
+            'npp.8.9.9.1.Installer.arm64.exe'
         }
         else {
-            'npp.8.9.9.Installer.x64.exe'
+            'npp.8.9.9.1.Installer.x64.exe'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '4d7bccb7d2f7c2c275369ec930332bea42061f97b1609e3bc4120652978addd1'
+            'e5ac20348d83693a2816f4ed8e4a3118d5759f258af07c8cec525d1e0cc026e9'
         }
         else {
-            'a18cfb33d616c8eecda0059604d40bdb9d607fbc4ede857c8be6e41986464367'
+            'ce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152'
         }
 
         $config.DefinitionId | Should -Be 'NotepadPlusPlus'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/'
-        $result.Package.version | Should -Be '8.9.9'
+        $result.Package.version | Should -Be '8.9.9.1'
         $result.Package.assigned.install.kind | Should -Be 'nsisInstaller'
         $result.Package.assigned.install.targetDirectoryArgument.prefix | Should -Be '/D='
         $result.Package.discovery.existingInstall.searchLocations[0].kind | Should -Be 'windowsUninstallRegistryKey'

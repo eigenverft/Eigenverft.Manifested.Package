@@ -5,8 +5,8 @@
     "publisherId": "Eigenverft",
     "publisherName": "Eigenverft",
     "definitionId": "NotepadPlusPlus",
-    "definitionRevision": 13,
-    "publishedAtUtc": "2026-11-10T06:30:37Z",
+    "definitionRevision": 14,
+    "publishedAtUtc": "2026-12-09T22:08:47Z",
     "depotNamespace": "evf",
     "definitionSignature": {
       "kind": "signed",
@@ -16,8 +16,8 @@
       "signerDisplayName": "Eigenverft Package Catalog Signing",
       "certificateSubject": "CN=Eigenverft Package Catalog Signing, O=Eigenverft, OU=Package Catalog",
       "certificatePem": "-----BEGIN CERTIFICATE-----\r\nMIIEeTCCAuGgAwIBAgIIKol+V7w5VAwwDQYJKoZIhvcNAQELBQAwXDEYMBYGA1UE\r\nCxMPUGFja2FnZSBDYXRhbG9nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQD\r\nEyJFaWdlbnZlcmZ0IFBhY2thZ2UgQ2F0YWxvZyBTaWduaW5nMB4XDTI2MDUyNjE3\r\nMDYyMFoXDTM2MDUyNzE3MDYyMFowXDEYMBYGA1UECxMPUGFja2FnZSBDYXRhbG9n\r\nMRMwEQYDVQQKEwpFaWdlbnZlcmZ0MSswKQYDVQQDEyJFaWdlbnZlcmZ0IFBhY2th\r\nZ2UgQ2F0YWxvZyBTaWduaW5nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKC\r\nAYEAy74Y0qaGfXBpOhivaSkusxGbSTYxSM3XS63ZndgsJe1GFfbuxfoOgq4Qe9Ll\r\nDw/2lvtToiNeZy08mnVp+NJE9qJUGESZDNoHkR2BniaPW5AlEtTnsclDlbkpuJyG\r\nW4AIUD7Q4ZO+HDy8N/UTmhG0j1p69Q5eXvonkDt62Md7J24C8UXr4nSk13jFo7+Z\r\nBVln3lGes2CK+OYGF/XT3oYEXZRBTW34cobaYbNPGmLm9L+D0UArm0bMrbpRkatP\r\nH1FT6zt4DVQpb1yb3TJKKwuJEdGFPwrRb1SvV7Ni+SJZcGZyHL9KxXlJ5Vg6sfVh\r\nGUu32qmNs8YHfaelPDgWSV4pDX7nyOp1xUud3nBhCHoFcovc21UCTjVUdUfJEBKU\r\ngZkJ76CobCBrNCXImkUe7h2uSxH4MVoyiciEdjuek1l2dI2MxeaqtljKi3dg8QgM\r\nWCOo3I4wQEku4QXAKGZBR3Od40jeBxdOJIIa4OuXcc/MXJZjKOi4OXyncZwf93Vb\r\niNkBAgMBAAGjPzA9MAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud\r\nDgQWBBQQy2kfDvCtojoANV2gIE6JLPhm4TANBgkqhkiG9w0BAQsFAAOCAYEAAU35\r\nPuA16j1nKX4ADmZEi77ho+73XhXXT6YRzo+8iVfx5B/VzJCaEsWzjg1qoPWV+QhY\r\nh3Jrd38pZNBiaTeSCu6f0H7jbjBfHlhOD5878OpJSXe35BG54SQyyAIsw6nAr+AT\r\n9YaQppDrAq/psrPaFVl+70s6uMnop+EDd717eifkSORZO303PraoIn1ZHNcAN5iN\r\n+cSCSp3HBpFjau+X0565543Z6O7OgSeHa6rFyxxGfgphZDMdDbKxx46lZGBeUx/B\r\npgSyxnp3Xgtfp0hpvwAM5rx+um2bDm1XsfCLiXjlN/zdgXneMWaK35KqXSs0EfBy\r\nlhDBIcRCjoA1AbKb0FzoE+oNapzf9NwJGXiuzz6WK0YW4ZP0p2o3xdJDuLNm9dtg\r\n9+53GuSu0GX6e2yl+0H0RafglvJgW7iGVl1ILyy2J9vVCrkL/T0UBrIuQNwJqE0H\r\nX6JfdAlppMDBhmJzm9yHWFwob8IygH59Xqmm0dVqzPhlck1Sm4KmZZ18aWMw\r\n-----END CERTIFICATE-----",
-      "signedAtUtc": "2026-11-10T06:34:17.2381108Z",
-      "signatureValue": "eEj5sMFSQjeBZzuqUS8Ty0Ll7Kask4dZyXVFV0Gofx2KGEbhI3S5JWgrx0m1mpNkE2eYzWQwHTlJtj9oJ6tBI8zXr2xBu0Y+45BeMruLfkFbjTBPp5wNh/Y9FElhY2ksWlCqk1S6RQKdLqDXnamMBH+0piZxEp4nISrFNEBgGRDHF5zuZEm0wFU3poVY2wLihERziqJYSEEM24PGWrLER60GdvklH5weZCXqTx7XnKuzIMdZg/wTY4YAyE6pAEYbNeAQoz2U3ni9C+dehz6deXROmD2fjDlLvCZQWsn47AurmAbKzEhyG8JGlj+ZoZGOOUuakldWqPTnUeVc2+ZWZqkrdLpEw9lSlb7h8fJU7SlM0bMKZ9e3ss5XQWaxrRqthv1BMUsjWmkjJZDhNb5mY8VgX9FUYp8r9qLrRsymdIYBJf5FYbOwRuZ0AtEDDPpj8P9SqjIuY0IajhJZtU1VQJIQBGYr9M7cEjOxl2i2LhDwBxUMjnHdS/qGkGQYhsb8"
+      "signedAtUtc": "2026-12-09T22:08:48.6468436Z",
+      "signatureValue": "bkm0mNaYBBiNHxgeR9BhGok/Uk3MaxSODiSHXxogWu+ftnolsvBEjGVgXLSFb3MA6WdRhLY9Qk6tu/8rCiXc1nUML0AoUqLjSFNf0nozG9PWC2p8/9B5zsfHmLqLJa+dR92drD3Yb2IUXJjOWzmYuJCrnNWLokJnzkxHh4FFZFKvYuAkfrbwbuolelXJx3QXA3UeRUm2Iec/18Y3egjYoWg6a1RImMjdvdm6ggpGUZJj6SvgIceByX58QALFe/6g/a2HhDkuQuDH6m1En5rDLB5s1fSC0UFzCYNuMq/yvYOaqLJIagGI8jRRngXOAqECqI5bVKPQ/1S3im6RXm+IWAmBLxck//Y4NhbqZVK5hCm6Znr87qnqPSWOO9oOXMiwQlI1jo79sjfMnV8cdk2+tkVSTSySmfrgHAyT9fQlBRZGq0W2G8Q0JXg6DB6Aqz9D8P66LLR1OPL+22/dboJKrVM7QPwIg+Xf2fWXnzTXFbWPmb3vgmO+oaazjM9TchkI"
     }
   },
   "display": {
@@ -121,6 +121,46 @@
       }
     ],
     "releases": [
+      {
+        "version": "8.9.9.1",
+        "releaseTracks": [
+          "stable"
+        ],
+        "targetArtifacts": {
+          "NotepadPlusPlus-win-x64-stable": {
+            "artifactId": "notepad-plus-plus-8.9.9.1-win-x64",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "ce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152"
+                },
+                "publisherSignature": {
+                  "kind": "authenticode",
+                  "requireValid": true,
+                  "subjectContains": "NOTEPAD++"
+                }
+              }
+            }
+          },
+          "NotepadPlusPlus-win-arm64-stable": {
+            "artifactId": "notepad-plus-plus-8.9.9.1-win-arm64",
+            "artifactFiles": {
+              "package": {
+                "contentHash": {
+                  "algorithm": "sha256",
+                  "value": "e5ac20348d83693a2816f4ed8e4a3118d5759f258af07c8cec525d1e0cc026e9"
+                },
+                "publisherSignature": {
+                  "kind": "authenticode",
+                  "requireValid": true,
+                  "subjectContains": "NOTEPAD++"
+                }
+              }
+            }
+          }
+        }
+      },
       {
         "version": "8.9.9",
         "releaseTracks": [
