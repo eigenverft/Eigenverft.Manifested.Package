@@ -331,23 +331,23 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'nodeJsRelease' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'node-v26.13.0-win-arm64.zip'
+            'node-v26.15.0-win-arm64.zip'
         }
         else {
-            'node-v26.13.0-win-x64.zip'
+            'node-v26.15.0-win-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'a9427139595156ef484e1fb08957676e09d4232368dd1743a2a9f93f3d241b14'
+            'bc314197252db356d936f0e3d9c5e6f7fe3440769d1e34360994dae99cbdf32b'
         }
         else {
-            'dcc60d59a0746999f99064a01c020445d54d84228c691cdbf25b49ac3b59150a'
+            '879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53'
         }
 
         $config.DefinitionId | Should -Be 'NodeRuntime'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://nodejs.org/dist/'
-        $result.Package.version | Should -Be '26.13.0'
-        $result.Package.releaseTag | Should -Be 'v26.13.0'
+        $result.Package.version | Should -Be '26.15.0'
+        $result.Package.releaseTag | Should -Be 'v26.15.0'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
@@ -681,5 +681,14 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $release.upstreamRelease.releaseTag | Should -Be '15.2.0'
         $release.targetArtifacts.'HarfBuzzCli-win64-stable'.artifactFiles.package.contentHash.value | Should -Be '43c087782785cb87eb487e4347daa48952983551ab66a497fef680717c43f671'
         $release.targetArtifacts.'HarfBuzzCli-win32-stable'.artifactFiles.package.contentHash.value | Should -Be '121783f045795c4d5fb24bc0fbb7458cb542184dfde4528eeb09cd8d28ce815c'
+    }
+
+    It 'retains the maintained Node 24 release as a distinct explicit version' {
+        $config = Get-PackageConfig -DefinitionId 'NodeRuntime'
+        $pinned = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '24.24.0')
+        $pinned.Package.version | Should -Be '24.24.0'
+        $pinned.Package.releaseTag | Should -Be 'v24.24.0'
+        $expectedHash = if ($config.Architecture -eq 'arm64') { 'e182bd1026a6811c5ef22d8380dcc0bbb78006f752ee911f830f9b418e0da22f' } else { '97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc' }
+        $pinned.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
     }
 }
