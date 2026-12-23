@@ -125,9 +125,9 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition.GitHubOwner | Should -Be 'ggml-org'
         $sourceDefinition.GitHubRepository | Should -Be 'llama.cpp'
         $result.PackageId | Should -Be 'llama-cpp-win-cpu-x64-stable'
-        $result.Package.version | Should -Be '13122'
-        $result.Package.releaseTag | Should -Be 'b13122'
-        $result.Package.artifactFiles[0].relativePath | Should -Be 'llama-b13122-bin-win-cpu-x64.zip'
+        $result.Package.version | Should -Be '13656'
+        $result.Package.releaseTag | Should -Be 'b13656'
+        $result.Package.artifactFiles[0].relativePath | Should -Be 'llama-b13656-bin-win-cpu-x64.zip'
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
         $result.Package.assigned.pathRegistration.source.use | Should -Be 'discovery.presence.commands'
         @($config.Definition.discovery.presence.files) | Should -Be @('llama-cli.exe', 'llama-server.exe', 'llama-quantize.exe', 'llama-bench.exe', 'llama-tokenize.exe')
@@ -181,24 +181,24 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'gitHubCliGitHub' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'gh_2.106.1_windows_arm64.zip'
+            'gh_2.108.0_windows_arm64.zip'
         }
         else {
-            'gh_2.106.1_windows_amd64.zip'
+            'gh_2.108.0_windows_amd64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'b52787c41fe94a0b38b33c703e24214fc74b05181f9f64d3c628e720e6867396'
+            'b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e'
         }
         else {
-            '13a7ffb0aee8d0a172a6749916dd6d7b6b5013d4c3b08ef0533c6be769f61425'
+            'fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7'
         }
 
         $config.DefinitionId | Should -Be 'GHCli'
         $sourceDefinition.Kind | Should -Be 'githubRelease'
         $sourceDefinition.GitHubOwner | Should -Be 'cli'
         $sourceDefinition.GitHubRepository | Should -Be 'cli'
-        $result.Package.version | Should -Be '2.106.1'
-        $result.Package.releaseTag | Should -Be 'v2.106.1'
+        $result.Package.version | Should -Be '2.108.0'
+        $result.Package.releaseTag | Should -Be 'v2.108.0'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.install.kind | Should -Be 'expandArchive'
@@ -331,23 +331,23 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'nodeJsRelease' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'node-v26.15.0-win-arm64.zip'
+            'node-v26.15.1-win-arm64.zip'
         }
         else {
-            'node-v26.15.0-win-x64.zip'
+            'node-v26.15.1-win-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'bc314197252db356d936f0e3d9c5e6f7fe3440769d1e34360994dae99cbdf32b'
+            '41319cc1ed09ff2ec785fcc23343867d03e9479c5ebed3546a7fa50fb220729a'
         }
         else {
-            '879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53'
+            'd2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37de1e'
         }
 
         $config.DefinitionId | Should -Be 'NodeRuntime'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://nodejs.org/dist/'
-        $result.Package.version | Should -Be '26.15.0'
-        $result.Package.releaseTag | Should -Be 'v26.15.0'
+        $result.Package.version | Should -Be '26.15.1'
+        $result.Package.releaseTag | Should -Be 'v26.15.1'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedSha256
         $result.Package.assigned.pathRegistration.source.kind | Should -Be 'shim'
@@ -398,22 +398,22 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
         $sourceDefinition = Get-PackageSourceDefinition -PackageConfig $config -SourceRef ([pscustomobject]@{ scope = 'definition'; id = 'cursorAgentCliLab' })
 
         $expectedFileName = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            'agent-cli-package-2026.12.04-3564be9-win32-arm64.zip'
+            'agent-cli-package-2026.12.15-99da7c2-win32-arm64.zip'
         }
         else {
-            'agent-cli-package-2026.12.04-3564be9-win32-x64.zip'
+            'agent-cli-package-2026.12.15-99da7c2-win32-x64.zip'
         }
         $expectedSha256 = if ([string]::Equals([string]$config.Architecture, 'arm64', [System.StringComparison]::OrdinalIgnoreCase)) {
-            '83516a5f4eb3233c78e4edb3e37f855fc47a905af6374b0664d314e2d465fd29'
+            '9bd9f126ed3b007a91163a289a192277493c70f925ad86f553408f382b101012'
         }
         else {
-            '5283233b102e2e03062aae863cf93f94a036666aa449940e76980107cdfa7b6b'
+            'da84f801731f98867a219aa98735f049268db689df1c160467e36dfa4e58ac85'
         }
 
         $config.DefinitionId | Should -Be 'CursorCli'
         $sourceDefinition.Kind | Should -Be 'download'
         $sourceDefinition.BaseUri | Should -Be 'https://downloads.cursor.com/lab/'
-        $result.Package.version | Should -Be '2026.12.04-3564be9'
+        $result.Package.version | Should -Be '2026.12.15-99da7c2'
         $result.Package.assigned.install.kind | Should -Be 'expandArchive'
         $result.Package.assigned.install.expandedRoot | Should -Be 'dist-package'
         $result.Package.artifactFiles[0].relativePath | Should -Be $expectedFileName
@@ -427,7 +427,7 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
     It 'loads the shipped materialized npm definitions without authored package-file acquisition' {
 
         $cases = @(
-            [pscustomobject]@{ DefinitionId = 'CodexCli'; PackageSpec = '@openai/codex@{version}'; Version = '0.175.0'; Command = 'codex'; RelativePath = 'codex.cmd'; Dependencies = @('VisualCppRedistributable', 'NodeRuntime') }
+            [pscustomobject]@{ DefinitionId = 'CodexCli'; PackageSpec = '@openai/codex@{version}'; Version = '0.180.0'; Command = 'codex'; RelativePath = 'codex.cmd'; Dependencies = @('VisualCppRedistributable', 'NodeRuntime') }
             [pscustomobject]@{ DefinitionId = 'OpenCodeCli'; PackageSpec = 'opencode-ai@{version}'; Version = '1.19.6'; Command = 'opencode'; RelativePath = 'opencode.cmd'; Dependencies = @('NodeRuntime') }
         )
 
@@ -654,7 +654,7 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
     It 'preserves the prior llama.cpp build and verifies the new archive digest' {
         $config = Get-PackageConfig -DefinitionId 'LlamaCppRuntime'
         $latest = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config)
-        $latest.Package.artifactFiles[0].contentHash.value | Should -Be '7e2282606ce9edbafb3956638bd74194cc6399f32b40f0c2515595be8ea4bc56'
+        $latest.Package.artifactFiles[0].contentHash.value | Should -Be 'd31d5d1a9ee27524ddc0d0258175d0e36791558b55edda0cdc251f65d0354426'
         $pinned = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config -PackageVersionSelector '12242')
         $pinned.Package.releaseTag | Should -Be 'b12242'
         $pinned.Package.artifactFiles[0].contentHash.value | Should -Be '4723cd1f1b10169b6ca681f787ea37238e449b1c56538b4b90c71a82fad949a0'
@@ -695,8 +695,8 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
     It 'selects the refreshed VS Code portable archives' {
         $config = Get-PackageConfig -DefinitionId 'VSCodeRuntime'
         $result = Resolve-PackagePackage -PackageResult (New-PackageResult -PackageConfig $config)
-        $result.Package.version | Should -Be '1.150.0'
-        $expectedHash = if ($config.Architecture -eq 'arm64') { 'd11de31a9b64ccad4461fc8cd5bc5dc8e974c9e28351e7ab626a357d7faebabb' } else { '8c9d11299e55e46248c344542a9aa0b4943297ff06665fed4c3033b1c6e30f01' }
+        $result.Package.version | Should -Be '1.151.1'
+        $expectedHash = if ($config.Architecture -eq 'arm64') { '3d0c9c0e7bb9237b3191549409fc3067889ecebc2ba0edea560c4d85265b9147' } else { '4e6ab3d7468ea9c0aeb743c81a38af44031605be9e410f62d6f830ed5e46d75a' }
         $result.Package.artifactFiles[0].contentHash.value | Should -Be $expectedHash
         $result.Package.assigned.install.kind | Should -Be 'expandArchive'
     }
@@ -704,19 +704,19 @@ Invoke-TestPackageDescribe -Name 'Eigenverft.Manifested.Package Package - shippe
     It 'selects the refreshed signed VS Code user installer' {
         $config = Get-PackageConfig -DefinitionId 'VSCodeUser'
         $release = $config.Definition.artifacts.releases[0]
-        $release.version | Should -Be '1.150.0'
+        $release.version | Should -Be '1.151.1'
         $file = $release.targetArtifacts.windows_user_x64.artifactFiles.package
-        $file.relativePath | Should -Be 'VSCodeUserSetup-x64-1.150.0.exe'
-        $file.contentHash.value | Should -Be '1161ab3a843639b8551f28cd0b2c054dbb8da76efcb19dc313f01aa6485fc105'
+        $file.relativePath | Should -Be 'VSCodeUserSetup-x64-1.151.1.exe'
+        $file.contentHash.value | Should -Be 'd83d74ea0a886445c3860b73c7d4ca2ee8c346e89540f0419b4e122f9bb8f4da'
         $file.publisherSignature.subjectContains | Should -Be 'Microsoft Corporation'
     }
 
     It 'pins the already-published offline package seed and its independent companion artifacts' {
         $config = Get-PackageConfig -DefinitionId 'EigenverftManifestedPackage'
         $release = $config.Definition.artifacts.releases[0]
-        $release.version | Should -Be '1.20266.29712'
+        $release.version | Should -Be '1.20267.4203'
         $files = $release.targetArtifacts.'EigenverftManifestedPackage-psmodule-stable'.artifactFiles
-        $files.package.contentHash.value | Should -Be 'e697403b2e69ae0733e16a4f11a4cb7623abd8666452894ba6d6cf66feb11a53'
+        $files.package.contentHash.value | Should -Be 'e20405baa2679f3b1ec87eaf6d860ffd254e0c62d31d73089a13e8bde50431cb'
         $files.packageManagementPackage.contentHash.value | Should -Be '7e1f8a75b6bc8a83d8abff79f6690fc1dfbd534fd3e5733d97e19bcb5954c13e'
         $files.powerShellGetPackage.relativePath | Should -Be 'PowerShellGet.2.2.6.nupkg'
         $files.powerShellGetPackage.contentHash.value | Should -Be 'b990e99a41892c9fb3f3b2bf7def0ca73324046dc898d9f3d4bdb432c44bd4fd'
