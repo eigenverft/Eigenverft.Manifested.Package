@@ -13,7 +13,7 @@
 RootModule = 'Eigenverft.Manifested.Package.psm1'
 
 # Version number of this module.
-  ModuleVersion = '1.20267.4203'
+  ModuleVersion = '1.20267.22584'
 
 # Supported PSEditions
 CompatiblePSEditions = @('Desktop', 'Core')
