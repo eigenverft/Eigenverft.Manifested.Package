@@ -345,9 +345,9 @@ To add an installed documentation page, copy `Documentation\DocTemplate.html`, r
 | Area | Definition IDs |
 | --- | --- |
 | Core runtimes and prerequisites | `NodeRuntime`, `PythonRuntime`, `PowerShell7`, `DotNetSdk10`, `VisualCppRedistributable` |
-| Developer tools | `GitRuntime`, `GHCli`, `VSCodeRuntime`, `VSCodeUser`, `NotepadPlusPlus`, `SevenZip` |
+| Developer tools | `GitRuntime`, `GHCli`, `VSCodeRuntime`, `VSCodeUser`, `NotepadPlusPlus`, `SevenZip`, `ImageMagick`, `HarfBuzzCli` |
 | CLI agents | `CodexCli`, `OpenCodeCli`, `CursorCli` |
-| Local AI / runtime resources | `LlamaCppRuntime`, `Qwen35_9B_Q6_K_Model`, `MiniCPM5_1B_Q8_Model` |
+| Local AI / runtime resources | `LlamaCppRuntime`, `Qwen35_9B_Q6_K_Model`, `Qwen38_27B_Q6_K_Model`, `MiniCPM5_1B_Q8_Model`, `MiniCPM5_2B_Q8_0_Model`, `Granite41_3B_Q8_Model`, `Granite42_3B_Q8_Model`, `G9V3_3B_Q8_Model`, `Ornith15_9B_Q6_K_Model` |
 | PowerShell bootstrap modules | `PackageManagement`, `PowerShellGet`, `EigenverftManifestedAgent`, `EigenverftManifestedPackage` |
 
 After assignment, packages can expose commands such as `python`, `pwsh`, `git`, `gh`, `code`, `notepad++`, `node`, `npm`, `npx`, `dotnet`, `7z`, `opencode`, `codex`, Cursor's `agent`, and llama.cpp tools — depending on the definition.
@@ -357,7 +357,7 @@ After assignment, packages can expose commands such as `python`, `pwsh`, `git`, 
 - `OpenCodeCli` and `CodexCli` are npm-backed; they depend on `NodeRuntime`, and Codex also depends on `VisualCppRedistributable`.
 - `GHCli` and `CursorCli` provide package-owned command shims for `gh` and Cursor's `agent` command.
 - `VisualCppRedistributable` is a machine prerequisite: it can report already-satisfied state from registry validation and only runs the Microsoft installer when needed. Use an elevated session if installation or repair is required.
-- `LlamaCppRuntime` ships the llama.cpp runtime; `Qwen35_9B_Q6_K_Model` and `MiniCPM5_1B_Q8_Model` are pinned GGUF model resources that depend on it.
+- `LlamaCppRuntime` ships the llama.cpp runtime; the `*_Model` definitions are pinned GGUF model resources that depend on it.
 - `SevenZip` installs pinned 7-Zip via MSI under the package-owned install layout.
 - `DotNetSdk10` installs a portable .NET 10 SDK for local build and tool workflows.
 - npm-based CLIs share the packaged Node runtime and write npm config under the module's local configuration area, not into a machine-wide npm config.
